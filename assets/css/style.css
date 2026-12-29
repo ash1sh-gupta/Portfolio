@@ -73,10 +73,11 @@ body{background-color:#070614;background-image:linear-gradient(#ffffff09 1px,tra
 .rail a:hover{border-color:#8b7bff;transform:translateY(-2px)}
 .rail sup{position:absolute;right:-3px;top:-3px;width:17px;height:17px;border-radius:50%;background:#167a42;color:#fff;font:600 10px/17px Inter,sans-serif;text-align:center}
 @media(min-width:1240px){
- .hero{padding:9rem 0 5rem}.hero .wrap{width:min(1140px,100% - 232px)}.hero .split{gap:6rem}
+ .hero{padding:10.5rem 0 5rem}.hero .wrap{width:min(1140px,100% - 232px)}.hero .split{gap:6rem}
  .rail{position:absolute;left:34px;top:170px;flex-direction:column;margin:0}
  .rail::after{content:"";width:1px;height:44px;margin:auto;background:linear-gradient(#8b7bff,transparent)}
- .badge.top{right:-26px}.badge.bottom{left:-42px}
+ .shot img{transform:scale(1.2);transform-origin:bottom center}
+ .badge.top{top:-54px;right:-48px}.badge.bottom{bottom:28px;left:-56px}
  .stats{flex-wrap:nowrap;gap:1.4rem}.stats span{white-space:nowrap}.stats b{font-size:1.65rem}.stats span{font-size:.76rem}}
 @media(max-width:1239px){
  #toggle{display:block}.talk{margin-left:0}#theme{margin-left:auto}

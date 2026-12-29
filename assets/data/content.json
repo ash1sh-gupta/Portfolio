@@ -10,7 +10,7 @@
     "hero_cta_label": "View my work →",
     "hero_cta_url": "#projects",
     "hero_image_url": "assets/img/upload-hero-1798581292735.webp",
-    "hero_image_alt": "Vishal teaching an Information Security class at Parul University",
+    "hero_image_alt": "Portrait of Ashish Gupta",
     "about_kick": "ABOUT",
     "about_heading": "Teacher, researcher, *builder.*",
     "about_image_url": "assets/img/about.webp",
@@ -65,7 +65,22 @@
       "is_visible": true
     }
   ],
-  "badges": [],
+  "badges": [
+    {
+      "id": "bg-1",
+      "title": "AWS Cloud",
+      "subtitle": "EC2 · S3 · Lambda · IAM",
+      "position": "top",
+      "is_visible": true
+    },
+    {
+      "id": "bg-2",
+      "title": "🏅 Gold Medalist",
+      "subtitle": "University Topper, MCA",
+      "position": "bottom",
+      "is_visible": true
+    }
+  ],
   "social_links": [
     {
       "id": "soc-1",
