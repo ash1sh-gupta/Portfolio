@@ -21,8 +21,8 @@ nav{width:min(1240px,100% - 24px);margin:auto;display:flex;align-items:center;ju
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:2rem 0 2.5rem}
 .stats{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem}.stats b{display:block;font-size:2rem}.stats span{color:#a5a2b8;font-size:.82rem}
 .pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #ffffff1c;border-radius:99px;padding:.45rem 1rem;font-size:.85rem}.pill i{width:8px;height:8px;border-radius:50%;background:#4ade80}
-.shot{position:relative;max-width:500px;width:100%;margin-inline:auto}.shot img{width:100%;height:auto;border-radius:32px;border:1px solid #ffffff2a}
-.badge{position:absolute;background:#14121fe6;border:1px solid #ffffff22;border-radius:16px;padding:.7rem 1rem;font-size:.78rem;color:#a5a2b8}.badge b{display:block;color:#fff;font-size:1rem}
+.shot{position:relative;max-width:500px;width:100%;margin-inline:auto}.shot img{width:100%;height:auto;border:0;border-radius:0;background:transparent;box-shadow:none;-webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 100%);mask-image:linear-gradient(to bottom,#000 72%,transparent 100%)}
+.badge{position:absolute;z-index:2;background:#14121fe6;border:1px solid #ffffff22;border-radius:16px;padding:.7rem 1rem;font-size:.78rem;color:#a5a2b8}.badge b{display:block;color:#fff;font-size:1rem}
 .badge.top{top:-18px;right:-12px}.badge.bottom{bottom:28px;left:-36px}
 .about{grid-template-columns:.7fr 1.3fr}.round{border-radius:28px;width:100%;max-width:400px;margin-inline:auto}
 .grid{display:grid;gap:20px;align-content:start}.grid+.grid{margin-top:20px}
@@ -99,7 +99,7 @@ html[data-theme=light] .btn{background:#ffffffb3;color:#17152a;border-color:#5b3
 html[data-theme=light] .btn.solid{background:#1d1838;color:#fff}
 html[data-theme=light] .badge{background:#fffffff0;border-color:#5b3fe026;color:#56526e;box-shadow:0 14px 30px #3a2a8a26}
 html[data-theme=light] .badge b{color:#17152a}
-html[data-theme=light] :is(.shot img,.round){border-color:#fff;box-shadow:0 26px 60px #3a2a8a33}
+html[data-theme=light] .round{border-color:#fff;box-shadow:0 26px 60px #3a2a8a33}
 html[data-theme=light] :is(input,textarea){background:#fff;color:#17152a;border-color:#5b3fe033}
 html[data-theme=light] .tags li{border-color:#5b3fe055}
 html[data-theme=light] .gallery figcaption{color:#fff}
