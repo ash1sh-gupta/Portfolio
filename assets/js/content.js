@@ -213,7 +213,7 @@
           const pos = b.position === 'bottom' ? 'bottom' : 'top'
           const cap = el('figcaption', `badge ${pos}`)
           cap.appendChild(el('b', null, b.title))
-          cap.appendChild(document.createTextNode(b.subtitle))
+          cap.appendChild(el('span', null, b.subtitle))
           shot.appendChild(cap)
         })
       }
