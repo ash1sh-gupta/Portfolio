@@ -224,3 +224,12 @@ html[data-theme=light] .fa-whatsapp{color:#0f8a43!important}
 html[data-theme=light] .fa-envelope{color:#b35c00!important}
 html[data-theme=light] .fa-linkedin,html[data-theme=light] .fa-linkedin-in{color:#0a66c2!important}
 html[data-theme=light] .fa-instagram{color:#c4327f!important}
+
+/* Fix: tablet and mobile must use a grid, not the desktop flex row */
+@media(max-width:1023px){
+  .hero .wrap.split{display:grid}
+  .hero .split .shot{width:100%}
+}
+@media(max-width:600px){
+  .hero .split .shot img{width:128%;max-width:none;flex:none}
+}
