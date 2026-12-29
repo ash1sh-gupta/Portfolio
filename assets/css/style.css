@@ -230,11 +230,15 @@ html[data-theme=light] .fa-instagram{color:#c4327f!important}
   .hero .wrap.split{display:grid}
   .hero .split .shot{width:100%}
 }
+/* Phone: text on the left, equally tall photo on the right */
 @media(max-width:600px){
-  .hero .split .shot img{width:128%;max-width:none;flex:none}
-}
-
-/* Phone: smaller circle that stays beside the text, head above it */
-@media(max-width:600px){
-  .hero .split .shot::before{width:100%;height:auto;aspect-ratio:1;top:24%}
+  .hero .split{grid-template-columns:55fr 45fr;column-gap:4px}
+  .hero .split .pill{grid-column:1;grid-row:1;font-size:clamp(.5rem,2.3vw,.75rem);padding:.3rem .55rem;margin-bottom:.7rem}
+  .hero .split h1{grid-column:1;grid-row:2;font-size:clamp(1.1rem,5.4vw,1.8rem);margin:0 0 .7rem}
+  .hero .split .lead{grid-column:1;grid-row:3;font-size:clamp(.66rem,2.9vw,.9rem);line-height:1.6;margin:0}
+  .hero .split .actions{grid-column:1;grid-row:4;grid-template-columns:1fr;justify-items:start;gap:7px;margin:.9rem 0 0}
+  .hero .split .actions .btn{font-size:.7rem;padding:.55rem .85rem}
+  .hero .split .shot{grid-column:2;grid-row:1 / span 4;align-self:end;height:100%}
+  .hero .split .shot img{width:165%;max-width:none;flex:none}
+  .hero .split .shot::before{width:125%;top:30%}
 }
