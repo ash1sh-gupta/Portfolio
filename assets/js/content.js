@@ -87,28 +87,32 @@
     return node
   }
 
-  // Safely parses **bold** and *gradient* markers into DOM nodes (no innerHTML).
+  // Safely parses **bold**, *gradient*, and newline markers into DOM nodes (no innerHTML).
   function renderFormattedText(parent, rawText) {
     parent.textContent = ''
-    const text = String(rawText || '')
+    const lines = String(rawText || '').split('\n')
     const tokenRegex = /(\*\*[^*]+\*\*|\*[^*]+\*)/g
-    let lastIndex = 0
-    let match
-    while ((match = tokenRegex.exec(text)) !== null) {
-      if (match.index > lastIndex) {
-        parent.appendChild(document.createTextNode(text.slice(lastIndex, match.index)))
+    lines.forEach((text, lineIdx) => {
+      if (lineIdx > 0) parent.appendChild(document.createElement('br'))
+      tokenRegex.lastIndex = 0
+      let lastIndex = 0
+      let match
+      while ((match = tokenRegex.exec(text)) !== null) {
+        if (match.index > lastIndex) {
+          parent.appendChild(document.createTextNode(text.slice(lastIndex, match.index)))
+        }
+        const token = match[0]
+        if (token.startsWith('**') && token.endsWith('**')) {
+          parent.appendChild(el('strong', null, token.slice(2, -2)))
+        } else {
+          parent.appendChild(el('span', 'g', token.slice(1, -1)))
+        }
+        lastIndex = tokenRegex.lastIndex
       }
-      const token = match[0]
-      if (token.startsWith('**') && token.endsWith('**')) {
-        parent.appendChild(el('strong', null, token.slice(2, -2)))
-      } else {
-        parent.appendChild(el('span', 'g', token.slice(1, -1)))
+      if (lastIndex < text.length) {
+        parent.appendChild(document.createTextNode(text.slice(lastIndex)))
       }
-      lastIndex = tokenRegex.lastIndex
-    }
-    if (lastIndex < text.length) {
-      parent.appendChild(document.createTextNode(text.slice(lastIndex)))
-    }
+    })
   }
 
   function applyLinkAttrs(anchor, rawUrl) {
