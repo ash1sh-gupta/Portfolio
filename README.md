@@ -1,6 +1,6 @@
-# Prof. Vishal Singh — Portfolio & GitHub-Native Admin CMS
+# Ashish Gupta — Portfolio & GitHub-Native Admin CMS
 
-A 100% free, static **GitHub Pages** portfolio website—just like `https://imvishalkrsingh.github.io/Portfolioo/`—with a built-in `/admin/` dashboard that saves edits, WebP images, and résumé PDFs directly to your GitHub repository. **No external database or cloud storage service required.**
+A 100% free, static **GitHub Pages** portfolio website with a built-in `/admin/` dashboard that saves edits, WebP images, and résumé PDFs directly to your GitHub repository. **No external database or cloud storage service required.**
 
 ---
 
@@ -15,7 +15,7 @@ A 100% free, static **GitHub Pages** portfolio website—just like `https://imvi
 │   └── admin.js                # GitHub API auth, CRUD, WebP compression, PDF upload & reorder
 └── assets/
     ├── Favicon.png
-    ├── Vishal-Kumar-Singh-Resume.pdf
+    ├── resume.pdf                  # Résumé PDF (uploaded via /admin/)
     ├── css/
     │   └── style.css           # Public site styles
     ├── data/

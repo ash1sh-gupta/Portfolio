@@ -1266,7 +1266,7 @@
               const wrap = el('div', 'form-grid')
               const row1 = el('div', 'form-row')
               const titleIn = textInput(existing?.title, 'LinkedIn')
-              const subIn = textInput(existing?.subtitle, 'in/imvishalkrsingh')
+              const subIn = textInput(existing?.subtitle, 'in/your-handle')
               row1.append(field('Title', titleIn), field('Subtitle', subIn))
               const urlIn = textInput(existing?.url, 'https://... or mailto:...')
               const row2 = el('div', 'form-row')
@@ -1301,7 +1301,7 @@
             row1.append(field('Section label', kickIn), field('Heading (*word* = gradient)', headIn))
             const row2 = el('div', 'form-row')
             const formIn = textInput(s.formspree_endpoint, 'https://formspree.io/f/...')
-            const footIn = textInput(s.footer_text, '© 2026 Vishal Kumar Singh')
+            const footIn = textInput(s.footer_text, '© 2026 Ashish Gupta')
             row2.append(field('Formspree endpoint', formIn), field('Footer text', footIn))
             const saveBtn = el('button', 'btn solid', 'Save Contact & Footer')
             saveBtn.type = 'submit'

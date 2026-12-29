@@ -1,24 +1,25 @@
 (() => {
   const SEED_DATA = {
     settings: {
-      site_title: 'Prof. Vishal Singh',
-      meta_description: 'Prof. Vishal Singh, Assistant Professor in CSE at Parul University, Vadodara. Cloud computing, AWS, virtualization and cloud security.',
-      nav_logo: 'Prof. Vishal Singh',
+      site_title: 'Ashish Gupta',
+      meta_description: 'Ashish Gupta is an aspiring Software Engineer exploring Java backend development, AI integration, and intelligent applications to build practical, scalable software solutions.',
+      nav_logo: 'Ashish Gupta',
       talk_label: "Let's talk ↗",
       status_text: 'Open to relocation · Vadodara, India',
-      hero_headline: 'Building *cloud* engineers, one class at a time.',
-      hero_lead: "I'm **Vishal Kumar Singh**, Assistant Professor (CSE) at Parul University. I work on AWS, virtualization and cloud security.",
+      hero_headline: 'Building intelligent software, one solution at a time.',
+      hero_lead: "I'm **Ashish Gupta**, an aspiring Software Engineer focused on Java backend development, Spring Boot, database systems, REST APIs, and AI integration.",
       hero_cta_label: 'View my work →',
       hero_cta_url: '#projects',
       hero_image_url: 'assets/img/teaching.webp',
-      hero_image_alt: 'Vishal teaching an Information Security class at Parul University',
+      hero_image_alt: 'Portrait of Ashish Gupta',
       about_kick: 'ABOUT',
       about_heading: 'Teacher, researcher, *builder.*',
       about_image_url: 'assets/img/about.webp',
-      about_image_alt: 'Portrait of Vishal Kumar Singh',
+      about_image_alt: 'Portrait of Ashish Gupta',
       about_paragraphs: [
-        'I am an Assistant Professor in Computer Science & Engineering at Parul University, specializing in Cloud Computing, AWS, Virtualization and Cloud Security.',
-        'I am an M.Tech graduate and MCA Gold Medalist & University Topper, with a Scopus-indexed research publication. I have delivered AWS Academy curriculum and hands-on training, and led internship coordination for 1,500+ students with an 85% placement rate.'
+        "I'm a Computer Science Engineering student at Parul University, focused on software engineering, Java backend development, and AI integration.",
+        'I work with Java, Spring Boot, SQL, and REST APIs, while exploring how artificial intelligence can enhance modern software applications. I enjoy building practical projects, strengthening my engineering fundamentals, and continuously learning technologies that shape the future of software development.',
+        'My goal is to develop reliable, scalable, and intelligent solutions to real-world problems.'
       ],
       skills_kick: 'SKILLS',
       skills_heading: 'What I work with',
@@ -34,174 +35,22 @@
       gallery_heading: 'Beyond the *classroom.*',
       contact_kick: 'CONNECT',
       contact_heading: "Let's stay *connected.*",
-      formspree_endpoint: 'https://formspree.io/f/xyyozeaq',
-      footer_text: '© 2026 Vishal Kumar Singh',
-      resume_url: 'assets/Vishal-Kumar-Singh-Resume.pdf',
+      formspree_endpoint: '',
+      footer_text: '© 2026 Ashish Gupta',
+      resume_url: '#',
       resume_label: 'Download résumé ↓'
     },
-    stats: [
-      { value: '1,500+', label: 'Students coordinated' },
-      { value: '85%', label: 'Placement rate' },
-      { value: '9.23', label: 'MCA CGPA, Gold Medal' },
-      { value: 'Scopus', label: 'Indexed publication' }
-    ],
-    badges: [
-      { title: 'AWS Cloud', subtitle: 'EC2 · S3 · Lambda · IAM', position: 'top' },
-      { title: '🏅 Gold Medalist', subtitle: 'University Topper, MCA', position: 'bottom' }
-    ],
-    social_links: [
-      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/imvishalkrsingh/', icon_class: 'fa-brands fa-linkedin-in', badge_number: null },
-      { label: 'GitHub', url: 'https://github.com/imvishalkrsingh', icon_class: 'fa-brands fa-github', badge_number: null },
-      { label: 'Twitter / X', url: 'https://twitter.com/imvishalkrsingh/', icon_class: 'fa-brands fa-x-twitter', badge_number: null },
-      { label: 'Instagram', url: 'https://www.instagram.com/imvishalkrsingh/', icon_class: 'fa-brands fa-instagram', badge_number: null },
-      { label: 'Email', url: 'mailto:vishalkumarsingh162@gmail.com', icon_class: 'fa-solid fa-envelope', badge_number: null },
-      { label: 'WhatsApp channel: Prof. Vishal Singh', url: 'https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v', icon_class: 'fa-brands fa-whatsapp', badge_number: '1' },
-      { label: 'WhatsApp channel: The Cloud Classroom', url: 'https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W', icon_class: 'fa-brands fa-whatsapp', badge_number: '2' }
-    ],
-    skill_categories: [
-      { title: 'Cloud Computing', tags: ['AWS', 'EC2', 'S3', 'Lambda', 'IAM', 'VPC', 'SNS', 'DynamoDB', 'Cloud Architecture', 'Serverless'] },
-      { title: 'Virtualization & Security', tags: ['VMware / Hypervisor concepts', 'Cloud Virtualization', 'AES-256', 'HMAC-SHA256', 'Secure Cloud Transmission'] },
-      { title: 'Networking & OS', tags: ['TCP/IP', 'DNS', 'HTTP', 'Subnetting', 'Linux', 'Shell Scripting'] },
-      { title: 'Programming & Tools', tags: ['Python', 'JavaScript', 'SQL', 'Git', 'GitHub', 'VS Code', 'Postman', 'Curriculum Design', 'Research Mentorship'] }
-    ],
-    experiences: [
-      {
-        period: 'April 2024 – Present',
-        role: 'Assistant Professor',
-        organization: 'Parul University, Vadodara',
-        points: [
-          'Teach Cloud Computing, Virtualization and Software Engineering to B.Tech students.',
-          'Deliver AWS Cloud Foundations, Linux, Networking and Git & GitHub training.',
-          'Conducted a Masterclass on Cloud Computing & AWS.',
-          'Authored the undergraduate Virtualization and Cloud Computing curriculum with hands-on AWS labs.',
-          'Led internship coordination for 1,500 students with an 85% placement rate.',
-          'Guide final-year students on projects, research papers and viva preparation.',
-          'Maintain UGC, NAAC and IQAC compliance documentation.'
-        ]
-      }
-    ],
-    education: [
-      { period: '2024 – 2026', degree: 'M.Tech, Computer Science (Cloud Computing)', institution: 'Gyanveer University, Sagar' },
-      { period: '2022 – 2024', degree: 'MCA, Cloud Computing', institution: 'SAGE University, Bhopal · CGPA 9.23 · Gold Medalist' },
-      { period: '2018 – 2021', degree: 'Bachelor of Computer Applications', institution: 'IGNOU' },
-      { period: '2016 – 2018', degree: 'Senior Secondary School', institution: 'BSEB, Patna' }
-    ],
-    publications: [
-      {
-        title: 'Real-Time Secure Cloud Transmission Framework for Agricultural Surveillance',
-        venue: 'Journal of Applied Science and Technology Trends, Vol. 6, Special Issue, pp. 15–24, 2025 · Scopus indexed',
-        points: [
-          'Edge-to-cloud model combining YOLOv5 detection, AES-256 encryption and HMAC-SHA256 integrity checks.',
-          '98.5% mAP@0.5 on 8,000 agricultural images; 0.17 s average encryption per image; SSIM 1.00.'
-        ],
-        paper_url: 'https://doi.org/10.38094/jastt605582',
-        button_label: 'Read paper →'
-      }
-    ],
-    projects: [
-      {
-        kind: 'featured',
-        title: 'Scalable Serverless Document Processor',
-        tags: ['AWS Lambda', 'S3', 'DynamoDB', 'SNS'],
-        points: [
-          'Event-driven pipeline that processes, resizes and secures uploaded documents.',
-          'Real-time admin notifications, with access controlled by IAM roles and S3 bucket policies.'
-        ]
-      },
-      {
-        kind: 'featured',
-        title: 'StudyNotion: EdTech Platform',
-        tags: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Redux'],
-        points: [
-          'Role-based access for admins, instructors and students.',
-          'REST APIs, payment gateway and Redux-driven content.'
-        ]
-      },
-      {
-        kind: 'mini',
-        title: 'Password Generator',
-        description: 'Choose a length, check strength and copy.',
-        image_url: 'assets/img/password-generator.webp',
-        image_alt: '',
-        project_url: 'https://imvishalkrsingh.github.io/Password-Generator/'
-      },
-      {
-        kind: 'mini',
-        title: 'Weather App',
-        description: 'Temperature, humidity and wind for any place.',
-        image_url: 'assets/img/weather-app.webp',
-        image_alt: '',
-        project_url: 'https://imvishalkrsingh.github.io/weather-app/'
-      },
-      {
-        kind: 'mini',
-        title: 'Dev Detective',
-        description: 'Look up GitHub user profiles and stats.',
-        image_url: 'assets/img/dev-detective.webp',
-        image_alt: '',
-        project_url: 'https://imvishalkrsingh.github.io/Dev-detective/'
-      },
-      {
-        kind: 'mini',
-        title: 'Tic-Tac-Toe',
-        description: 'A two-player game in HTML, CSS and JavaScript.',
-        image_url: 'assets/img/tic-tac-toe.webp',
-        image_alt: '',
-        project_url: 'https://imvishalkrsingh.github.io/Tic-Tac-Toe/'
-      }
-    ],
-    achievements: [
-      {
-        kind: 'photo',
-        title: 'MCA Gold Medalist & University Topper',
-        subtitle: 'SAGE University, Bhopal · Cloud Computing',
-        image_url: 'assets/img/convocation.webp',
-        image_alt: 'MCA Gold Medalist & University Topper',
-        is_landscape: false
-      },
-      {
-        kind: 'photo',
-        title: 'Professional Competence in Sustainability',
-        subtitle: 'Certificate · Parul University',
-        image_url: 'assets/img/certificate.webp',
-        image_alt: 'Professional Competence in Sustainability',
-        is_landscape: true
-      },
-      {
-        kind: 'text',
-        kicker: 'ELIGIBILITY',
-        title: 'Bihar STET Qualified',
-        subtitle: 'Paper 2, Computer Science · District Top 4 rank'
-      },
-      {
-        kind: 'text',
-        kicker: 'RESEARCH',
-        title: 'Scopus-indexed paper',
-        subtitle: 'JASTT, 2025'
-      },
-      {
-        kind: 'text',
-        kicker: 'CERTIFICATIONS',
-        title: 'AWS · Oracle · Cisco',
-        subtitle: 'AWS Academy Cloud Foundations, OCI Foundations, Cybersecurity Essentials'
-      }
-    ],
-    gallery_items: [
-      { image_url: 'assets/img/campus.webp', caption: 'On campus', alt: 'On campus' },
-      { image_url: 'assets/img/parul.webp', caption: 'Parul University', alt: 'Parul University' },
-      { image_url: 'assets/img/cafe.webp', caption: 'Beyond work', alt: 'Beyond work' },
-      { image_url: 'assets/img/car.webp', caption: 'Life outside class', alt: 'Life outside class' }
-    ],
-    connect_cards: [
-      { title: 'Instagram', subtitle: '@imvishalkrsingh', url: 'https://www.instagram.com/imvishalkrsingh/', icon_class: 'fa-brands fa-instagram', icon_color: '#ff6a9e' },
-      { title: 'LinkedIn', subtitle: 'in/imvishalkrsingh', url: 'https://www.linkedin.com/in/imvishalkrsingh/', icon_class: 'fa-brands fa-linkedin', icon_color: '#5aa9ff' },
-      { title: 'Twitter / X', subtitle: '@imvishalkrsingh', url: 'https://twitter.com/imvishalkrsingh/', icon_class: 'fa-brands fa-x-twitter', icon_color: '#ffffff' },
-      { title: 'GitHub', subtitle: 'imvishalkrsingh', url: 'https://github.com/imvishalkrsingh', icon_class: 'fa-brands fa-github', icon_color: '#c9c5ff' },
-      { title: 'Prof. Vishal Singh', subtitle: 'WhatsApp Channel', url: 'https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v', icon_class: 'fa-brands fa-whatsapp', icon_color: '#4ade80' },
-      { title: 'The Cloud Classroom', subtitle: 'WhatsApp Channel', url: 'https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W', icon_class: 'fa-brands fa-whatsapp', icon_color: '#4ade80' },
-      { title: 'Email', subtitle: 'vishalkumarsingh162@gmail.com', url: 'mailto:vishalkumarsingh162@gmail.com', icon_class: 'fa-solid fa-envelope', icon_color: '#ffb86b' },
-      { title: 'Online meet', subtitle: 'Schedule a 30-minute call', url: 'https://calendly.com/imvishalkrsingh/30min', icon_class: 'fa-solid fa-calendar-days', icon_color: '#8b7bff' }
-    ]
+    stats: [],
+    badges: [],
+    social_links: [],
+    skill_categories: [],
+    experiences: [],
+    education: [],
+    publications: [],
+    projects: [],
+    achievements: [],
+    gallery_items: [],
+    connect_cards: []
   }
 
   function sanitizeUrl(raw, fallback = '#') {
@@ -651,10 +500,15 @@
     const contentPath = cfg.CONTENT_PATH || 'assets/data/content.json'
 
     try {
-      const sep = contentPath.includes('?') ? '&' : '?'
-      const res = await fetch(`${contentPath}${sep}v=${Date.now()}`, { cache: 'no-store' })
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
-      const json = await res.json()
+      let json
+      if (window.__contentPromise) {
+        json = await window.__contentPromise
+      } else {
+        const sep = contentPath.includes('?') ? '&' : '?'
+        const res = await fetch(`${contentPath}${sep}v=${Date.now()}`, { cache: 'no-store' })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        json = await res.json()
+      }
 
       renderPortfolio({
         settings: json.settings || SEED_DATA.settings,
