@@ -65,15 +65,7 @@
       "is_visible": true
     }
   ],
-  "badges": [
-    {
-      "id": "bg-2",
-      "title": "🏅 Gold Medalist",
-      "subtitle": "University Topper, MCA",
-      "position": "bottom",
-      "is_visible": true
-    }
-  ],
+  "badges": [],
   "social_links": [
     {
       "id": "soc-1",
