@@ -1,8 +1,8 @@
 {
   "settings": {
-    "site_title": "Prof. Vishal Singh",
-    "meta_description": "Prof. Vishal Singh, Assistant Professor in CSE at Parul University, Vadodara. Cloud computing, AWS, virtualization and cloud security.",
-    "nav_logo": "Prof. Vishal Singh",
+    "site_title": "Ashish Gupta",
+    "meta_description": "Ashish Gupta is an aspiring Software Engineer exploring Java backend development, AI integration, and intelligent applications to build practical, scalable software solutions.",
+    "nav_logo": "Ashish Gupta",
     "talk_label": "Let's talk ↗",
     "status_text": "Open to relocation · Vadodara, India",
     "hero_headline": "Building *cloud* engineers, one class at a time.",
@@ -39,29 +39,164 @@
     "resume_label": "Download résumé ↓"
   },
   "stats": [
-    { "id": "st-1", "value": "1,500+", "label": "Students coordinated", "is_visible": true },
-    { "id": "st-2", "value": "85%", "label": "Placement rate", "is_visible": true },
-    { "id": "st-3", "value": "9.23", "label": "MCA CGPA, Gold Medal", "is_visible": true },
-    { "id": "st-4", "value": "Scopus", "label": "Indexed publication", "is_visible": true }
+    {
+      "id": "st-1",
+      "value": "1,500+",
+      "label": "Students coordinated",
+      "is_visible": true
+    },
+    {
+      "id": "st-2",
+      "value": "85%",
+      "label": "Placement rate",
+      "is_visible": true
+    },
+    {
+      "id": "st-3",
+      "value": "9.23",
+      "label": "MCA CGPA, Gold Medal",
+      "is_visible": true
+    },
+    {
+      "id": "st-4",
+      "value": "Scopus",
+      "label": "Indexed publication",
+      "is_visible": true
+    }
   ],
   "badges": [
-    { "id": "bg-1", "title": "AWS Cloud", "subtitle": "EC2 · S3 · Lambda · IAM", "position": "top", "is_visible": true },
-    { "id": "bg-2", "title": "🏅 Gold Medalist", "subtitle": "University Topper, MCA", "position": "bottom", "is_visible": true }
+    {
+      "id": "bg-1",
+      "title": "AWS Cloud",
+      "subtitle": "EC2 · S3 · Lambda · IAM",
+      "position": "top",
+      "is_visible": true
+    },
+    {
+      "id": "bg-2",
+      "title": "🏅 Gold Medalist",
+      "subtitle": "University Topper, MCA",
+      "position": "bottom",
+      "is_visible": true
+    }
   ],
   "social_links": [
-    { "id": "soc-1", "label": "LinkedIn", "url": "https://www.linkedin.com/in/imvishalkrsingh/", "icon_class": "fa-brands fa-linkedin-in", "badge_number": null, "is_visible": true },
-    { "id": "soc-2", "label": "GitHub", "url": "https://github.com/imvishalkrsingh", "icon_class": "fa-brands fa-github", "badge_number": null, "is_visible": true },
-    { "id": "soc-3", "label": "Twitter / X", "url": "https://twitter.com/imvishalkrsingh/", "icon_class": "fa-brands fa-x-twitter", "badge_number": null, "is_visible": true },
-    { "id": "soc-4", "label": "Instagram", "url": "https://www.instagram.com/imvishalkrsingh/", "icon_class": "fa-brands fa-instagram", "badge_number": null, "is_visible": true },
-    { "id": "soc-5", "label": "Email", "url": "mailto:vishalkumarsingh162@gmail.com", "icon_class": "fa-solid fa-envelope", "badge_number": null, "is_visible": true },
-    { "id": "soc-6", "label": "WhatsApp channel: Prof. Vishal Singh", "url": "https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v", "icon_class": "fa-brands fa-whatsapp", "badge_number": "1", "is_visible": true },
-    { "id": "soc-7", "label": "WhatsApp channel: The Cloud Classroom", "url": "https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W", "icon_class": "fa-brands fa-whatsapp", "badge_number": "2", "is_visible": true }
+    {
+      "id": "soc-1",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/imvishalkrsingh/",
+      "icon_class": "fa-brands fa-linkedin-in",
+      "badge_number": null,
+      "is_visible": true
+    },
+    {
+      "id": "soc-2",
+      "label": "GitHub",
+      "url": "https://github.com/imvishalkrsingh",
+      "icon_class": "fa-brands fa-github",
+      "badge_number": null,
+      "is_visible": true
+    },
+    {
+      "id": "soc-3",
+      "label": "Twitter / X",
+      "url": "https://twitter.com/imvishalkrsingh/",
+      "icon_class": "fa-brands fa-x-twitter",
+      "badge_number": null,
+      "is_visible": true
+    },
+    {
+      "id": "soc-4",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/imvishalkrsingh/",
+      "icon_class": "fa-brands fa-instagram",
+      "badge_number": null,
+      "is_visible": true
+    },
+    {
+      "id": "soc-5",
+      "label": "Email",
+      "url": "mailto:vishalkumarsingh162@gmail.com",
+      "icon_class": "fa-solid fa-envelope",
+      "badge_number": null,
+      "is_visible": true
+    },
+    {
+      "id": "soc-6",
+      "label": "WhatsApp channel: Prof. Vishal Singh",
+      "url": "https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v",
+      "icon_class": "fa-brands fa-whatsapp",
+      "badge_number": "1",
+      "is_visible": true
+    },
+    {
+      "id": "soc-7",
+      "label": "WhatsApp channel: The Cloud Classroom",
+      "url": "https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W",
+      "icon_class": "fa-brands fa-whatsapp",
+      "badge_number": "2",
+      "is_visible": true
+    }
   ],
   "skill_categories": [
-    { "id": "sk-1", "title": "Cloud Computing", "tags": ["AWS", "EC2", "S3", "Lambda", "IAM", "VPC", "SNS", "DynamoDB", "Cloud Architecture", "Serverless"], "is_visible": true },
-    { "id": "sk-2", "title": "Virtualization & Security", "tags": ["VMware / Hypervisor concepts", "Cloud Virtualization", "AES-256", "HMAC-SHA256", "Secure Cloud Transmission"], "is_visible": true },
-    { "id": "sk-3", "title": "Networking & OS", "tags": ["TCP/IP", "DNS", "HTTP", "Subnetting", "Linux", "Shell Scripting"], "is_visible": true },
-    { "id": "sk-4", "title": "Programming & Tools", "tags": ["Python", "JavaScript", "SQL", "Git", "GitHub", "VS Code", "Postman", "Curriculum Design", "Research Mentorship"], "is_visible": true }
+    {
+      "id": "sk-1",
+      "title": "Cloud Computing",
+      "tags": [
+        "AWS",
+        "EC2",
+        "S3",
+        "Lambda",
+        "IAM",
+        "VPC",
+        "SNS",
+        "DynamoDB",
+        "Cloud Architecture",
+        "Serverless"
+      ],
+      "is_visible": true
+    },
+    {
+      "id": "sk-2",
+      "title": "Virtualization & Security",
+      "tags": [
+        "VMware / Hypervisor concepts",
+        "Cloud Virtualization",
+        "AES-256",
+        "HMAC-SHA256",
+        "Secure Cloud Transmission"
+      ],
+      "is_visible": true
+    },
+    {
+      "id": "sk-3",
+      "title": "Networking & OS",
+      "tags": [
+        "TCP/IP",
+        "DNS",
+        "HTTP",
+        "Subnetting",
+        "Linux",
+        "Shell Scripting"
+      ],
+      "is_visible": true
+    },
+    {
+      "id": "sk-4",
+      "title": "Programming & Tools",
+      "tags": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Postman",
+        "Curriculum Design",
+        "Research Mentorship"
+      ],
+      "is_visible": true
+    }
   ],
   "experiences": [
     {
@@ -82,10 +217,34 @@
     }
   ],
   "education": [
-    { "id": "edu-1", "period": "2024 – 2026", "degree": "M.Tech, Computer Science (Cloud Computing)", "institution": "Gyanveer University, Sagar", "is_visible": true },
-    { "id": "edu-2", "period": "2022 – 2024", "degree": "MCA, Cloud Computing", "institution": "SAGE University, Bhopal · CGPA 9.23 · Gold Medalist", "is_visible": true },
-    { "id": "edu-3", "period": "2018 – 2021", "degree": "Bachelor of Computer Applications", "institution": "IGNOU", "is_visible": true },
-    { "id": "edu-4", "period": "2016 – 2018", "degree": "Senior Secondary School", "institution": "BSEB, Patna", "is_visible": true }
+    {
+      "id": "edu-1",
+      "period": "2024 – 2026",
+      "degree": "M.Tech, Computer Science (Cloud Computing)",
+      "institution": "Gyanveer University, Sagar",
+      "is_visible": true
+    },
+    {
+      "id": "edu-2",
+      "period": "2022 – 2024",
+      "degree": "MCA, Cloud Computing",
+      "institution": "SAGE University, Bhopal · CGPA 9.23 · Gold Medalist",
+      "is_visible": true
+    },
+    {
+      "id": "edu-3",
+      "period": "2018 – 2021",
+      "degree": "Bachelor of Computer Applications",
+      "institution": "IGNOU",
+      "is_visible": true
+    },
+    {
+      "id": "edu-4",
+      "period": "2016 – 2018",
+      "degree": "Senior Secondary School",
+      "institution": "BSEB, Patna",
+      "is_visible": true
+    }
   ],
   "publications": [
     {
@@ -106,7 +265,12 @@
       "id": "proj-1",
       "kind": "featured",
       "title": "Scalable Serverless Document Processor",
-      "tags": ["AWS Lambda", "S3", "DynamoDB", "SNS"],
+      "tags": [
+        "AWS Lambda",
+        "S3",
+        "DynamoDB",
+        "SNS"
+      ],
       "points": [
         "Event-driven pipeline that processes, resizes and secures uploaded documents.",
         "Real-time admin notifications, with access controlled by IAM roles and S3 bucket policies."
@@ -117,7 +281,13 @@
       "id": "proj-2",
       "kind": "featured",
       "title": "StudyNotion: EdTech Platform",
-      "tags": ["MongoDB", "Express.js", "React", "Node.js", "Redux"],
+      "tags": [
+        "MongoDB",
+        "Express.js",
+        "React",
+        "Node.js",
+        "Redux"
+      ],
       "points": [
         "Role-based access for admins, instructors and students.",
         "REST APIs, payment gateway and Redux-driven content."
@@ -212,19 +382,107 @@
     }
   ],
   "gallery_items": [
-    { "id": "gal-1", "image_url": "assets/img/campus.webp", "caption": "On campus", "alt": "On campus", "is_visible": true },
-    { "id": "gal-2", "image_url": "assets/img/parul.webp", "caption": "Parul University", "alt": "Parul University", "is_visible": true },
-    { "id": "gal-3", "image_url": "assets/img/cafe.webp", "caption": "Beyond work", "alt": "Beyond work", "is_visible": true },
-    { "id": "gal-4", "image_url": "assets/img/car.webp", "caption": "Life outside class", "alt": "Life outside class", "is_visible": true }
+    {
+      "id": "gal-1",
+      "image_url": "assets/img/campus.webp",
+      "caption": "On campus",
+      "alt": "On campus",
+      "is_visible": true
+    },
+    {
+      "id": "gal-2",
+      "image_url": "assets/img/parul.webp",
+      "caption": "Parul University",
+      "alt": "Parul University",
+      "is_visible": true
+    },
+    {
+      "id": "gal-3",
+      "image_url": "assets/img/cafe.webp",
+      "caption": "Beyond work",
+      "alt": "Beyond work",
+      "is_visible": true
+    },
+    {
+      "id": "gal-4",
+      "image_url": "assets/img/car.webp",
+      "caption": "Life outside class",
+      "alt": "Life outside class",
+      "is_visible": true
+    }
   ],
   "connect_cards": [
-    { "id": "con-1", "title": "Instagram", "subtitle": "@imvishalkrsingh", "url": "https://www.instagram.com/imvishalkrsingh/", "icon_class": "fa-brands fa-instagram", "icon_color": "#ff6a9e", "is_visible": true },
-    { "id": "con-2", "title": "LinkedIn", "subtitle": "in/imvishalkrsingh", "url": "https://www.linkedin.com/in/imvishalkrsingh/", "icon_class": "fa-brands fa-linkedin", "icon_color": "#5aa9ff", "is_visible": true },
-    { "id": "con-3", "title": "Twitter / X", "subtitle": "@imvishalkrsingh", "url": "https://twitter.com/imvishalkrsingh/", "icon_class": "fa-brands fa-x-twitter", "icon_color": "#ffffff", "is_visible": true },
-    { "id": "con-4", "title": "GitHub", "subtitle": "imvishalkrsingh", "url": "https://github.com/imvishalkrsingh", "icon_class": "fa-brands fa-github", "icon_color": "#c9c5ff", "is_visible": true },
-    { "id": "con-5", "title": "Prof. Vishal Singh", "subtitle": "WhatsApp Channel", "url": "https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v", "icon_class": "fa-brands fa-whatsapp", "icon_color": "#4ade80", "is_visible": true },
-    { "id": "con-6", "title": "The Cloud Classroom", "subtitle": "WhatsApp Channel", "url": "https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W", "icon_class": "fa-brands fa-whatsapp", "icon_color": "#4ade80", "is_visible": true },
-    { "id": "con-7", "title": "Email", "subtitle": "vishalkumarsingh162@gmail.com", "url": "mailto:vishalkumarsingh162@gmail.com", "icon_class": "fa-solid fa-envelope", "icon_color": "#ffb86b", "is_visible": true },
-    { "id": "con-8", "title": "Online meet", "subtitle": "Schedule a 30-minute call", "url": "https://calendly.com/imvishalkrsingh/30min", "icon_class": "fa-solid fa-calendar-days", "icon_color": "#8b7bff", "is_visible": true }
+    {
+      "id": "con-1",
+      "title": "Instagram",
+      "subtitle": "@imvishalkrsingh",
+      "url": "https://www.instagram.com/imvishalkrsingh/",
+      "icon_class": "fa-brands fa-instagram",
+      "icon_color": "#ff6a9e",
+      "is_visible": true
+    },
+    {
+      "id": "con-2",
+      "title": "LinkedIn",
+      "subtitle": "in/imvishalkrsingh",
+      "url": "https://www.linkedin.com/in/imvishalkrsingh/",
+      "icon_class": "fa-brands fa-linkedin",
+      "icon_color": "#5aa9ff",
+      "is_visible": true
+    },
+    {
+      "id": "con-3",
+      "title": "Twitter / X",
+      "subtitle": "@imvishalkrsingh",
+      "url": "https://twitter.com/imvishalkrsingh/",
+      "icon_class": "fa-brands fa-x-twitter",
+      "icon_color": "#ffffff",
+      "is_visible": true
+    },
+    {
+      "id": "con-4",
+      "title": "GitHub",
+      "subtitle": "imvishalkrsingh",
+      "url": "https://github.com/imvishalkrsingh",
+      "icon_class": "fa-brands fa-github",
+      "icon_color": "#c9c5ff",
+      "is_visible": true
+    },
+    {
+      "id": "con-5",
+      "title": "Prof. Vishal Singh",
+      "subtitle": "WhatsApp Channel",
+      "url": "https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v",
+      "icon_class": "fa-brands fa-whatsapp",
+      "icon_color": "#4ade80",
+      "is_visible": true
+    },
+    {
+      "id": "con-6",
+      "title": "The Cloud Classroom",
+      "subtitle": "WhatsApp Channel",
+      "url": "https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W",
+      "icon_class": "fa-brands fa-whatsapp",
+      "icon_color": "#4ade80",
+      "is_visible": true
+    },
+    {
+      "id": "con-7",
+      "title": "Email",
+      "subtitle": "vishalkumarsingh162@gmail.com",
+      "url": "mailto:vishalkumarsingh162@gmail.com",
+      "icon_class": "fa-solid fa-envelope",
+      "icon_color": "#ffb86b",
+      "is_visible": true
+    },
+    {
+      "id": "con-8",
+      "title": "Online meet",
+      "subtitle": "Schedule a 30-minute call",
+      "url": "https://calendly.com/imvishalkrsingh/30min",
+      "icon_class": "fa-solid fa-calendar-days",
+      "icon_color": "#8b7bff",
+      "is_visible": true
+    }
   ]
 }
