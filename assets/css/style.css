@@ -233,3 +233,8 @@ html[data-theme=light] .fa-instagram{color:#c4327f!important}
 @media(max-width:600px){
   .hero .split .shot img{width:128%;max-width:none;flex:none}
 }
+
+/* Phone: smaller circle that stays beside the text, head above it */
+@media(max-width:600px){
+  .hero .split .shot::before{width:100%;height:auto;aspect-ratio:1;top:24%}
+}
