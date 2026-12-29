@@ -67,13 +67,6 @@
   ],
   "badges": [
     {
-      "id": "bg-1",
-      "title": "AWS Cloud",
-      "subtitle": "EC2 · S3 · Lambda · IAM",
-      "position": "top",
-      "is_visible": true
-    },
-    {
       "id": "bg-2",
       "title": "🏅 Gold Medalist",
       "subtitle": "University Topper, MCA",
