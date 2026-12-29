@@ -16,8 +16,9 @@
     "about_image_url": "assets/img/about.webp",
     "about_image_alt": "Portrait of Vishal Kumar Singh",
     "about_paragraphs": [
-      "I am an Assistant Professor in Computer Science & Engineering at Parul University, specializing in Cloud Computing, AWS, Virtualization and Cloud Security.",
-      "I am an M.Tech graduate and MCA Gold Medalist & University Topper, with a Scopus-indexed research publication. I have delivered AWS Academy curriculum and hands-on training, and led internship coordination for 1,500+ students with an 85% placement rate."
+      "I'm a Computer Science Engineering student at Parul University, focused on software engineering, Java backend development, and AI integration.",
+      "I work with Java, Spring Boot, SQL, and REST APIs, while exploring how artificial intelligence can enhance modern software applications. I enjoy building practical projects, strengthening my engineering fundamentals, and continuously learning technologies that shape the future of software development.",
+      "My goal is to develop reliable, scalable, and intelligent solutions to real-world problems."
     ],
     "skills_kick": "SKILLS",
     "skills_heading": "What I work with",
