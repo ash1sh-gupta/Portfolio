@@ -651,7 +651,7 @@
     const contentPath = cfg.CONTENT_PATH || 'assets/data/content.json'
 
     try {
-      const res = await fetch(contentPath, { cache: 'no-cache' })
+      const res = await fetch(contentPath, { cache: 'no-store' })
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const json = await res.json()
 
@@ -673,6 +673,7 @@
       console.warn('Could not load content.json, using built-in seed content:', err)
       renderPortfolio(SEED_DATA)
     } finally {
+      document.documentElement.classList.remove('loading')
       if (typeof window.initPortfolioObservers === 'function') window.initPortfolioObservers()
     }
   }
