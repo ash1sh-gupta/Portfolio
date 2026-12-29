@@ -651,7 +651,8 @@
     const contentPath = cfg.CONTENT_PATH || 'assets/data/content.json'
 
     try {
-      const res = await fetch(contentPath, { cache: 'no-store' })
+      const sep = contentPath.includes('?') ? '&' : '?'
+      const res = await fetch(`${contentPath}${sep}v=${Date.now()}`, { cache: 'no-store' })
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const json = await res.json()
 
