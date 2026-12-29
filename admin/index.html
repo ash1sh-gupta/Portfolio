@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin · Prof. Vishal Singh</title>
+<meta name="robots" content="noindex, nofollow">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){}</script>
+<link rel="icon" href="../assets/Favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div id="login-view" class="login-wrap">
+  <div class="card login-card">
+    <p class="kick">PORTFOLIO ADMIN</p>
+    <h1>Sign in with <span class="g">GitHub</span></h1>
+    <p class="muted">Connect directly to your GitHub Pages repository. No external database required.</p>
+    <form id="login-form">
+      <div class="form-row">
+        <label>GitHub Username
+          <input type="text" id="login-owner" required placeholder="imvishalkrsingh">
+        </label>
+        <label>Repository Name
+          <input type="text" id="login-repo" required placeholder="Portfolioo">
+        </label>
+      </div>
+      <label>Branch
+        <input type="text" id="login-branch" required value="main" placeholder="main">
+      </label>
+      <label>GitHub Fine-Grained Token
+        <input type="password" id="login-token" required autocomplete="current-password" placeholder="github_pat_...">
+        <span class="hint">Scoped to this repository only with Contents: Read &amp; Write. Stored only in this tab's session.</span>
+      </label>
+      <div id="login-error" class="alert error hidden" role="alert"></div>
+      <button type="submit" class="btn solid" id="login-btn">Connect &amp; Sign in →</button>
+    </form>
+    <div class="login-foot">
+      <a href="../" class="link-muted">← Back to public site</a>
+      <button id="theme-login" type="button" class="icon-btn" aria-label="Switch colour mode"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</div>
+
+<div id="app-view" class="app-shell hidden">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="sidebar-toggle" type="button" class="icon-btn mobile-only" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <span class="logo">Portfolio <span class="g">Admin</span></span>
+    </div>
+    <div class="topbar-actions">
+      <button id="theme-app" type="button" class="icon-btn" aria-label="Switch colour mode"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+      <a href="../" target="_blank" rel="noopener" class="btn">View site ↗</a>
+      <button id="logout-btn" type="button" class="btn">Log out</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside id="sidebar" class="sidebar" aria-label="Content sections">
+      <nav class="side-nav" id="side-nav">
+        <button type="button" class="side-link active" data-tab="profile"><i class="fa-solid fa-user-tie"></i>Profile &amp; Hero</button>
+        <button type="button" class="side-link" data-tab="stats"><i class="fa-solid fa-chart-simple"></i>Stats</button>
+        <button type="button" class="side-link" data-tab="badges"><i class="fa-solid fa-award"></i>Badges</button>
+        <button type="button" class="side-link" data-tab="social"><i class="fa-solid fa-share-nodes"></i>Social Links</button>
+        <button type="button" class="side-link" data-tab="about"><i class="fa-solid fa-address-card"></i>About</button>
+        <button type="button" class="side-link" data-tab="skills"><i class="fa-solid fa-layer-group"></i>Skills</button>
+        <button type="button" class="side-link" data-tab="experience"><i class="fa-solid fa-briefcase"></i>Experience</button>
+        <button type="button" class="side-link" data-tab="education"><i class="fa-solid fa-graduation-cap"></i>Education</button>
+        <button type="button" class="side-link" data-tab="research"><i class="fa-solid fa-book-open"></i>Research</button>
+        <button type="button" class="side-link" data-tab="projects"><i class="fa-solid fa-code"></i>Projects</button>
+        <button type="button" class="side-link" data-tab="achievements"><i class="fa-solid fa-trophy"></i>Achievements</button>
+        <button type="button" class="side-link" data-tab="gallery"><i class="fa-solid fa-images"></i>Gallery</button>
+        <button type="button" class="side-link" data-tab="contact"><i class="fa-solid fa-envelope"></i>Contact &amp; Footer</button>
+        <button type="button" class="side-link" data-tab="resume"><i class="fa-solid fa-file-pdf"></i>Resume</button>
+      </nav>
+    </aside>
+
+    <main class="panel-main">
+      <div id="status-banner" class="alert hidden" role="status"></div>
+      <div id="tab-content"></div>
+    </main>
+  </div>
+</div>
+
+<div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+  <div class="card modal-card">
+    <h3 id="confirm-title">Confirm deletion</h3>
+    <p id="confirm-message" class="muted">Are you sure you want to delete this item? This action cannot be undone.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="confirm-cancel">Cancel</button>
+      <button type="button" class="btn danger" id="confirm-ok">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
