@@ -276,7 +276,7 @@
         "Event-driven pipeline that processes, resizes and secures uploaded documents.",
         "Real-time admin notifications, with access controlled by IAM roles and S3 bucket policies."
       ],
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "proj-2",
