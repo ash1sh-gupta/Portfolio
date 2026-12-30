@@ -345,7 +345,7 @@
       "image_url": "assets/img/convocation.webp",
       "image_alt": "MCA Gold Medalist & University Topper",
       "is_landscape": false,
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "ach-2",
