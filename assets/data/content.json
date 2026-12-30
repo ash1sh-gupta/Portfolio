@@ -123,12 +123,12 @@
       "id": "soc-5"
     },
     {
-      "id": "soc-6",
       "label": "WhatsApp channel: Prof. Vishal Singh",
-      "url": "https://whatsapp.com/channel/0029VbBIUOyLdQebCav93g2v",
+      "url": "https://wa.me/917992392990",
       "icon_class": "fa-brands fa-whatsapp",
       "badge_number": "1",
-      "is_visible": true
+      "is_visible": true,
+      "id": "soc-6"
     },
     {
       "id": "soc-7",
