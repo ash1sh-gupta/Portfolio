@@ -468,13 +468,13 @@
       "is_visible": true
     },
     {
-      "id": "con-7",
       "title": "Email",
-      "subtitle": "vishalkumarsingh162@gmail.com",
-      "url": "mailto:vishalkumarsingh162@gmail.com",
+      "subtitle": "writestoashish@gmail.com",
+      "url": "mailto:writestoashish@gmail.com",
       "icon_class": "fa-solid fa-envelope",
       "icon_color": "#ffb86b",
-      "is_visible": true
+      "is_visible": true,
+      "id": "con-7"
     },
     {
       "id": "con-8",
