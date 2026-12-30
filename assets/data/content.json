@@ -107,12 +107,12 @@
       "is_visible": true
     },
     {
-      "id": "soc-4",
       "label": "Instagram",
-      "url": "https://www.instagram.com/imvishalkrsingh/",
+      "url": "https://www.instagram.com/aash1sh_gupta/",
       "icon_class": "fa-brands fa-instagram",
       "badge_number": null,
-      "is_visible": true
+      "is_visible": true,
+      "id": "soc-4"
     },
     {
       "label": "Email",
