@@ -441,13 +441,13 @@
       "is_visible": true
     },
     {
-      "id": "con-4",
       "title": "GitHub",
-      "subtitle": "imvishalkrsingh",
-      "url": "https://github.com/imvishalkrsingh",
+      "subtitle": "ash1sh-gupta",
+      "url": "https://github.com/ash1sh-gupta",
       "icon_class": "fa-brands fa-github",
       "icon_color": "#c9c5ff",
-      "is_visible": true
+      "is_visible": true,
+      "id": "con-4"
     },
     {
       "id": "con-5",
