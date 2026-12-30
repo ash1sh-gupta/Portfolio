@@ -395,14 +395,14 @@
       "image_url": "assets/img/parul.webp",
       "caption": "Parul University",
       "alt": "Parul University",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "gal-3",
       "image_url": "assets/img/cafe.webp",
       "caption": "Beyond work",
       "alt": "Beyond work",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "gal-4",
