@@ -50,13 +50,13 @@
       "id": "st-2",
       "value": "85%",
       "label": "Placement rate",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "st-3",
       "value": "9.23",
       "label": "MCA CGPA, Gold Medal",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "st-4",
