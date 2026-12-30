@@ -355,7 +355,7 @@
       "image_url": "assets/img/certificate.webp",
       "image_alt": "Professional Competence in Sustainability",
       "is_landscape": true,
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "ach-3",
@@ -363,7 +363,7 @@
       "kicker": "ELIGIBILITY",
       "title": "Bihar STET Qualified",
       "subtitle": "Paper 2, Computer Science · District Top 4 rank",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "ach-4",
