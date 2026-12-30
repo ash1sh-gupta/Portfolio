@@ -242,3 +242,6 @@ html[data-theme=light] .fa-instagram{color:#c4327f!important}
   .hero .split .shot img{width:165%;max-width:none;flex:none}
   .hero .split .shot::before{width:125%;top:30%}
 }
+
+.hero,
+html[data-theme=light] .hero{background:none}
