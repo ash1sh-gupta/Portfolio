@@ -83,12 +83,12 @@
   ],
   "social_links": [
     {
-      "id": "soc-1",
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/imvishalkrsingh/",
+      "url": "https://www.linkedin.com/in/ash1sh-gupta",
       "icon_class": "fa-brands fa-linkedin-in",
       "badge_number": null,
-      "is_visible": true
+      "is_visible": true,
+      "id": "soc-1"
     },
     {
       "id": "soc-2",
