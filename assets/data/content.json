@@ -293,7 +293,7 @@
         "Role-based access for admins, instructors and students.",
         "REST APIs, payment gateway and Redux-driven content."
       ],
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "proj-3",
@@ -303,7 +303,7 @@
       "image_url": "assets/img/password-generator.webp",
       "image_alt": "",
       "project_url": "https://imvishalkrsingh.github.io/Password-Generator/",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "proj-4",
