@@ -44,7 +44,7 @@
       "id": "st-1",
       "value": "1,500+",
       "label": "Students coordinated",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "st-2",
