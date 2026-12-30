@@ -237,7 +237,7 @@
       "period": "2018 – 2021",
       "degree": "Bachelor of Computer Applications",
       "institution": "IGNOU",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "edu-4",
