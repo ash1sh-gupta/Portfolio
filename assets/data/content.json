@@ -214,7 +214,7 @@
         "Guide final-year students on projects, research papers and viva preparation.",
         "Maintain UGC, NAAC and IQAC compliance documentation."
       ],
-      "is_visible": true
+      "is_visible": false
     }
   ],
   "education": [
