@@ -115,12 +115,12 @@
       "is_visible": true
     },
     {
-      "id": "soc-5",
       "label": "Email",
-      "url": "mailto:vishalkumarsingh162@gmail.com",
+      "url": "mailto:writestoashish@gmail.com",
       "icon_class": "fa-solid fa-envelope",
       "badge_number": null,
-      "is_visible": true
+      "is_visible": true,
+      "id": "soc-5"
     },
     {
       "id": "soc-6",
