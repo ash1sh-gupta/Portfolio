@@ -371,7 +371,7 @@
       "kicker": "RESEARCH",
       "title": "Scopus-indexed paper",
       "subtitle": "JASTT, 2025",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "ach-5",
@@ -379,7 +379,7 @@
       "kicker": "CERTIFICATIONS",
       "title": "AWS · Oracle · Cisco",
       "subtitle": "AWS Academy Cloud Foundations, OCI Foundations, Cybersecurity Essentials",
-      "is_visible": true
+      "is_visible": false
     }
   ],
   "gallery_items": [
