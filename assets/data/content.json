@@ -423,13 +423,13 @@
       "id": "con-1"
     },
     {
-      "id": "con-2",
       "title": "LinkedIn",
-      "subtitle": "in/imvishalkrsingh",
-      "url": "https://www.linkedin.com/in/imvishalkrsingh/",
+      "subtitle": "ash1sh-gupta",
+      "url": "https://www.linkedin.com/in/ash1sh-gupta",
       "icon_class": "fa-brands fa-linkedin",
       "icon_color": "#5aa9ff",
-      "is_visible": true
+      "is_visible": true,
+      "id": "con-2"
     },
     {
       "id": "con-3",
