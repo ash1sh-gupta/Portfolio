@@ -91,12 +91,12 @@
       "id": "soc-1"
     },
     {
-      "id": "soc-2",
       "label": "GitHub",
-      "url": "https://github.com/imvishalkrsingh",
+      "url": "https://github.com/ash1sh-gupta/",
       "icon_class": "fa-brands fa-github",
       "badge_number": null,
-      "is_visible": true
+      "is_visible": true,
+      "id": "soc-2"
     },
     {
       "id": "soc-3",
