@@ -131,12 +131,12 @@
       "id": "soc-6"
     },
     {
-      "id": "soc-7",
-      "label": "WhatsApp channel: The Cloud Classroom",
-      "url": "https://whatsapp.com/channel/0029VbB8Q1v9cDDVuC01sc0W",
+      "label": "Ashish Gupta",
+      "url": "https://wa.me/aash1sh_gupta/",
       "icon_class": "fa-brands fa-whatsapp",
       "badge_number": "2",
-      "is_visible": true
+      "is_visible": true,
+      "id": "soc-7"
     }
   ],
   "skill_categories": [
