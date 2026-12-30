@@ -388,7 +388,7 @@
       "image_url": "assets/img/campus.webp",
       "caption": "On campus",
       "alt": "On campus",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "id": "gal-2",
