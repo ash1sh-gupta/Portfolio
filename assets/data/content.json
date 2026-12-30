@@ -414,13 +414,13 @@
   ],
   "connect_cards": [
     {
-      "id": "con-1",
       "title": "Instagram",
-      "subtitle": "@imvishalkrsingh",
-      "url": "https://www.instagram.com/imvishalkrsingh/",
+      "subtitle": "@aash1sh_gupta",
+      "url": "https://www.instagram.com/aash1sh_gupta/",
       "icon_class": "fa-brands fa-instagram",
       "icon_color": "#ff6a9e",
-      "is_visible": true
+      "is_visible": true,
+      "id": "con-1"
     },
     {
       "id": "con-2",
