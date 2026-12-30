@@ -104,7 +104,7 @@
       "url": "https://twitter.com/imvishalkrsingh/",
       "icon_class": "fa-brands fa-x-twitter",
       "badge_number": null,
-      "is_visible": true
+      "is_visible": false
     },
     {
       "label": "Instagram",
