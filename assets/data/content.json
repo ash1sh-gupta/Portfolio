@@ -78,7 +78,7 @@
       "title": "🏅 Gold Medalist",
       "subtitle": "University Topper, MCA",
       "position": "bottom",
-      "is_visible": true
+      "is_visible": false
     }
   ],
   "social_links": [
@@ -409,7 +409,7 @@
       "image_url": "assets/img/car.webp",
       "caption": "Life outside class",
       "alt": "Life outside class",
-      "is_visible": true
+      "is_visible": false
     }
   ],
   "connect_cards": [
