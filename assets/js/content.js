@@ -6,7 +6,7 @@
       nav_logo: 'Ashish Gupta',
       talk_label: "Let's talk ↗",
       status_text: 'Open to relocation · Vadodara, India',
-      hero_headline: 'Building intelligent software, one solution at a time.',
+      hero_headline: 'Building intelligent\nsoftware, one\n*solution* at a time.',
       hero_lead: "I'm **Ashish Gupta**, an aspiring Software Engineer focused on Java backend development, Spring Boot, database systems, REST APIs, and AI integration.",
       hero_cta_label: 'View my work →',
       hero_cta_url: '#projects',
