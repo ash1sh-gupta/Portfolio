@@ -44,7 +44,8 @@ nav{width:min(1240px,100% - 24px);margin:auto;display:flex;align-items:center;ju
   box-shadow:0 20px 50px #0006;
   padding:122px 48px 40px;
 }
-#about .lead{font-family:Inter,system-ui,sans-serif;color:#a5a2b8;font-size:1rem;line-height:1.75;max-width:none}
+#about .lead{font-family:Inter,system-ui,sans-serif;color:#a5a2b8;font-size:1rem;line-height:1.75;max-width:none;text-align:justify}
+#about .lead p{text-align:justify}
 #about .lead p:last-child{margin-bottom:0}
 html[data-theme=light] #about .kick{color:#5b3fe0}
 html[data-theme=light] #about h2{color:#17152a}
