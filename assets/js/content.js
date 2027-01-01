@@ -234,8 +234,31 @@
       const lead = aboutSec.querySelector('.lead')
       if (lead) {
         lead.textContent = ''
-        const paras = Array.isArray(s.about_paragraphs) ? s.about_paragraphs : []
-        paras.forEach(pText => lead.appendChild(el('p', null, pText)))
+        const paras = Array.isArray(s.about_paragraphs) ? s.about_paragraphs.filter(Boolean) : []
+        paras.forEach((pText, idx) => {
+          if (idx === 0) {
+            const p = el('p', 'about-intro', pText)
+            lead.appendChild(p)
+            if (paras.length > 1) lead.appendChild(el('div', 'about-divider'))
+          } else if (idx === paras.length - 1 && paras.length >= 2) {
+            const box = el('div', 'about-goal')
+            const icon = el('span', 'about-goal-icon', '🚀')
+            icon.setAttribute('aria-hidden', 'true')
+            const p = document.createElement('p')
+            const match = String(pText).match(/^(My goal)\b(.*)$/i)
+            if (match) {
+              p.appendChild(el('strong', 'goal-lead', match[1]))
+              p.appendChild(document.createTextNode(match[2]))
+            } else {
+              p.textContent = pText
+            }
+            box.appendChild(icon)
+            box.appendChild(p)
+            lead.appendChild(box)
+          } else {
+            lead.appendChild(el('p', 'about-body', pText))
+          }
+        })
       }
     }
 
