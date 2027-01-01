@@ -26,7 +26,7 @@ nav{width:min(1240px,100% - 24px);margin:auto;display:flex;align-items:center;ju
 .badge.top{top:-18px;right:-12px}.badge.bottom{bottom:28px;left:-36px}
 /* About section (scoped, glowing card + goal callout, dark & light mode) */
 #about{padding:5rem 0;background:none;overflow-x:hidden}
-#about .wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+#about .wrap{margin-inline:auto}
 #about .kick{color:#8b7bff;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.18em;margin-bottom:.5rem}
 #about h2{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;color:#f4f3fa;font-size:clamp(1.9rem,4vw,2.75rem);margin-bottom:2rem}
 #about h2 .g{background-image:linear-gradient(90deg,#8b7bff,#4fd8e8,#ff7ac6)}
@@ -189,7 +189,7 @@ header,.hero,.hero h1,.hero .stats b,header .logo,header .menu,header .btn,.hero
 .rail sup{position:absolute;right:-3px;top:-3px;width:17px;height:17px;border-radius:50%;background:#167a42;color:#fff;font:600 10px/17px Inter,sans-serif;text-align:center}
 
 @media(min-width:1240px){
-  .hero .wrap{width:min(1560px,100% - 232px)}
+  .wrap,.hero .wrap{width:min(1560px,100% - 232px)}
   .rail{position:absolute;left:34px;top:170px;flex-direction:column;margin:0}
   .rail::after{content:"";width:1px;height:44px;margin:auto;background:linear-gradient(#8b7bff,transparent)}
 }
