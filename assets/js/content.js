@@ -13,7 +13,7 @@
       hero_image_url: 'assets/img/teaching.webp',
       hero_image_alt: 'Portrait of Ashish Gupta',
       about_kick: 'ABOUT',
-      about_heading: 'Teacher, researcher, *builder.*',
+      about_heading: 'Engineer, innovator, *builder.*',
       about_image_url: 'assets/img/about.webp',
       about_image_alt: 'Portrait of Ashish Gupta',
       about_paragraphs: [
@@ -226,7 +226,7 @@
       if (kick) kick.textContent = s.about_kick
       const h2 = aboutSec.querySelector('h2')
       if (h2) renderFormattedText(h2, s.about_heading)
-      const img = aboutSec.querySelector('img.round')
+      const img = aboutSec.querySelector('img.about-photo')
       if (img) {
         img.src = sanitizeUrl(s.about_image_url, 'assets/img/about.webp')
         img.alt = s.about_image_alt || ''
