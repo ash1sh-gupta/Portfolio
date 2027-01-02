@@ -261,7 +261,7 @@
       ],
       "paper_url": "https://doi.org/10.5281/zenodo.22863546",
       "button_label": "Read paper →",
-      "is_visible": false,
+      "is_visible": true,
       "id": "pub-1"
     }
   ],
