@@ -380,14 +380,6 @@
       "is_landscape": false,
       "is_visible": true,
       "id": "ach-1"
-    },
-    {
-      "id": "ach-3",
-      "kind": "text",
-      "kicker": "ELIGIBILITY",
-      "title": "Bihar STET Qualified",
-      "subtitle": "Paper 2, Computer Science · District Top 4 rank",
-      "is_visible": false
     }
   ],
   "gallery_items": [
