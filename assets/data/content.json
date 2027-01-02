@@ -62,7 +62,7 @@
       "id": "st-4",
       "value": "Scopus",
       "label": "Indexed publication",
-      "is_visible": true
+      "is_visible": false
     }
   ],
   "badges": [
