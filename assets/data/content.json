@@ -188,20 +188,28 @@
       "is_visible": true
     },
     {
-      "id": "sk-4",
       "title": "Programming & Tools",
       "tags": [
-        "Python",
-        "JavaScript",
+        "Java",
         "SQL",
+        "JavaScript",
+        "C",
+        "Basic Python",
         "Git",
         "GitHub",
-        "VS Code",
+        "Version Control",
+        "Maven",
         "Postman",
-        "Curriculum Design",
-        "Research Mentorship"
+        "VS Code",
+        "Data Structures & Algorithms",
+        "OOP",
+        "SDLC",
+        "Debugging",
+        "Software Testing",
+        "Basic System Design"
       ],
-      "is_visible": true
+      "is_visible": true,
+      "id": "sk-4"
     }
   ],
   "experiences": [
