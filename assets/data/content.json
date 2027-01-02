@@ -227,11 +227,13 @@
   ],
   "education": [
     {
-      "id": "edu-3",
-      "period": "2018 – 2021",
-      "degree": "Bachelor of Computer Applications",
-      "institution": "IGNOU",
-      "is_visible": false
+      "period": "2021",
+      "degree": "12th",
+      "institution": "Om National Academy",
+      "score": "85.75%",
+      "status": "Completed",
+      "is_visible": true,
+      "id": "edu-3"
     },
     {
       "period": "2019",
