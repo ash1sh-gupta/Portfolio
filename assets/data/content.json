@@ -234,11 +234,13 @@
       "is_visible": false
     },
     {
-      "id": "edu-4",
-      "period": "2016 – 2018",
-      "degree": "Senior Secondary School",
-      "institution": "BSEB, Patna",
-      "is_visible": false
+      "period": "2019",
+      "degree": "10th",
+      "institution": "Sahid Smarak Academy",
+      "score": "75%",
+      "status": "Completed",
+      "is_visible": true,
+      "id": "edu-4"
     }
   ],
   "publications": [
