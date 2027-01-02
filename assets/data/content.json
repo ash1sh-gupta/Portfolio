@@ -276,20 +276,37 @@
   ],
   "projects": [
     {
-      "id": "proj-1",
       "kind": "featured",
-      "title": "Scalable Serverless Document Processor",
+      "title": "Apex Response",
+      "subtitle": "An Automated Multi-Source Disaster SOS Verification and Intelligent Emergency Response System",
+      "description": "An emergency response system that verifies earthquake, flood, and landslide SOS reports using Gemini AI, external feeds, and 5-minute proximity correlation, then computes hazard-aware rescue routes with Dijkstra's algorithm.",
       "tags": [
-        "AWS Lambda",
-        "S3",
-        "DynamoDB",
-        "SNS"
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Gemini API",
+        "REST APIs",
+        "Leaflet",
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "Supabase",
+        "OpenStreetMap",
+        "Service Workers",
+        "IndexedDB"
       ],
       "points": [
-        "Event-driven pipeline that processes, resizes and secures uploaded documents.",
-        "Real-time admin notifications, with access controlled by IAM roles and S3 bucket policies."
+        "Collects and verifies earthquake, flood, and landslide SOS reports with GPS and multimodal evidence.",
+        "Uses Gemini AI for triage cues alongside external seismic, weather, and news feeds plus 5-minute proximity checks.",
+        "Computes hazard-aware rescue routes with Dijkstra's shortest-path algorithm for authority review.",
+        "Technology used: Java, Spring Boot, PostgreSQL, Gemini API, REST APIs, Leaflet, React, Node.js"
       ],
-      "is_visible": false
+      "project_url": "https://apex-response-l2z5.vercel.app/",
+      "image_url": null,
+      "image_alt": "",
+      "is_visible": true,
+      "id": "proj-1"
     },
     {
       "id": "proj-2",
