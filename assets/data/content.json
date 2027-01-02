@@ -442,7 +442,7 @@
       "url": "https://twitter.com/imvishalkrsingh/",
       "icon_class": "fa-brands fa-x-twitter",
       "icon_color": "#ffffff",
-      "is_visible": true
+      "is_visible": false
     },
     {
       "title": "GitHub",
