@@ -209,18 +209,17 @@
   ],
   "experiences": [
     {
-      "id": "exp-1",
       "period": "DEC 2026 – MAR 2027",
       "role": "Java Full Stack Developer Intern",
       "organization": "Kodesphere IT Solutions Pvt. Ltd.",
       "location_type": "Bengaluru, India · Internship",
       "status": "IN PROGRESS",
       "points": [
-        "Gaining hands-on experience in full-stack application development.",
-        "Working across Java, Spring Boot, frontend technologies and databases.",
-        "Exploring real-world software development and collaborative workflows."
+        "Joined **Kodesphere IT Solutions Pvt. Ltd.** as a Java Full Stack Developer Intern with the aim of gaining practical industry knowledge, understanding real-world software development practices, and applying academic concepts to practical challenges. The internship provides an opportunity to work with technologies such as Java, Spring Boot, MySQL, REST APIs, HTML, CSS, and JavaScript while developing a deeper understanding of how software applications are designed, developed, and integrated in a professional environment.",
+        "Through this experience, I aim to strengthen my technical foundation, learn from industry practices, understand the process of building reliable software solutions, and gain exposure to real-world problems and the approaches used to solve them. I look forward to continuously learning, contributing to development tasks, and growing as a software engineer through hands-on experience."
       ],
-      "is_visible": true
+      "is_visible": true,
+      "id": "exp-1"
     }
   ],
   "education": [
