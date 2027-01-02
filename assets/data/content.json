@@ -178,17 +178,18 @@
       "id": "sk-2"
     },
     {
-      "id": "sk-3",
-      "title": "Networking & OS",
+      "title": "AI & Workflows",
       "tags": [
-        "TCP/IP",
-        "DNS",
-        "HTTP",
-        "Subnetting",
-        "Linux",
-        "Shell Scripting"
+        "Gemini API",
+        "LLM Integration",
+        "Prompt Engineering",
+        "GitHub Copilot",
+        "Cursor",
+        "Claude Code",
+        "ChatGPT"
       ],
-      "is_visible": true
+      "is_visible": true,
+      "id": "sk-3"
     },
     {
       "title": "Programming & Tools",
