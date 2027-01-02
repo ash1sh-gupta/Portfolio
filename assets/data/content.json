@@ -149,21 +149,22 @@
   ],
   "skill_categories": [
     {
-      "id": "sk-1",
-      "title": "Cloud Computing",
+      "title": "Backend & Languages",
       "tags": [
-        "AWS",
-        "EC2",
-        "S3",
-        "Lambda",
-        "IAM",
-        "VPC",
-        "SNS",
-        "DynamoDB",
-        "Cloud Architecture",
-        "Serverless"
+        "Java",
+        "Spring Boot",
+        "Spring Data JPA",
+        "Spring JDBC",
+        "REST APIs",
+        "HTTP",
+        "Exception Handling",
+        "Layered Architecture",
+        "JavaScript",
+        "C",
+        "SQL"
       ],
-      "is_visible": true
+      "is_visible": true,
+      "id": "sk-1"
     },
     {
       "id": "sk-2",
