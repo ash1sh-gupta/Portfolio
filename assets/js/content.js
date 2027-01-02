@@ -319,8 +319,15 @@
           const card = el('div', 'card')
           card.appendChild(el('p', 'when', ed.period))
           card.appendChild(el('h3', null, ed.degree))
-          const details = [ed.institution, ed.score, ed.status].filter(Boolean).join(' · ')
-          card.appendChild(el('p', null, details))
+          card.appendChild(el('p', null, ed.institution))
+          if (ed.status === 'Currently Pursuing' || (ed.status && !ed.score)) {
+            card.appendChild(el('span', 'edu-status', ed.status))
+          }
+          if (ed.score) {
+            const num = parseFloat(String(ed.score).replace(/[^0-9.]/g, ''))
+            const isHigh = !Number.isNaN(num) && (String(ed.score).includes('%') ? num >= 80 : num >= 8)
+            card.appendChild(el('p', `edu-score${isHigh ? ' high' : ''}`, ed.score))
+          }
           eduCol.appendChild(card)
         })
         outerGrid.appendChild(eduCol)
