@@ -227,15 +227,6 @@
   ],
   "education": [
     {
-      "period": "2021",
-      "degree": "12th",
-      "institution": "Om National Academy",
-      "score": "85.75%",
-      "status": "Completed",
-      "is_visible": true,
-      "id": "edu-3"
-    },
-    {
       "period": "2023 - 2027",
       "degree": "B.Tech",
       "institution": "Parul University",
@@ -243,6 +234,15 @@
       "status": "Currently Pursuing",
       "is_visible": true,
       "id": "education-mye3cnvq-uzd7"
+    },
+    {
+      "period": "2021",
+      "degree": "12th",
+      "institution": "Om National Academy",
+      "score": "85.75%",
+      "status": "Completed",
+      "is_visible": true,
+      "id": "edu-3"
     },
     {
       "period": "2019",
