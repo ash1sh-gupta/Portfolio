@@ -662,7 +662,7 @@
     const statusText = textInput(s.status_text)
     row2.append(field('Navbar CTA button', talkLabel), field('Hero status pill', statusText))
 
-    const headline = textInput(s.hero_headline)
+    const headline = textArea(s.hero_headline, '', 3)
     const lead = textArea(s.hero_lead, '', 3)
 
     const row3 = el('div', 'form-row')
