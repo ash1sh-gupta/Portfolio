@@ -253,16 +253,16 @@
   ],
   "publications": [
     {
-      "id": "pub-1",
-      "title": "Real-Time Secure Cloud Transmission Framework for Agricultural Surveillance",
-      "venue": "Journal of Applied Science and Technology Trends, Vol. 6, Special Issue, pp. 15–24, 2025 · Scopus indexed",
+      "title": "An Automated Multi-Source Disaster SOS Verification and Intelligent Emergency Response System",
+      "venue": "Zenodo · Journal Article, Version v1, September 2026 · OpenAIRE indexed",
       "points": [
-        "Edge-to-cloud model combining YOLOv5 detection, AES-256 encryption and HMAC-SHA256 integrity checks.",
-        "98.5% mAP@0.5 on 8,000 agricultural images; 0.17 s average encryption per image; SSIM 1.00."
+        "Progressive Web Application combining Gemini multimodal AI triage, multi-source evidence verification, and Dijkstra’s shortest-path rescue routing.",
+        "Classifies earthquake, flood, and landslide SOS reports using seismic, weather, and news feeds alongside 5-minute nearby-report correlation and hazard-aware routing."
       ],
-      "paper_url": "https://doi.org/10.38094/jastt605582",
+      "paper_url": "https://doi.org/10.5281/zenodo.22863546",
       "button_label": "Read paper →",
-      "is_visible": false
+      "is_visible": false,
+      "id": "pub-1"
     }
   ],
   "projects": [
