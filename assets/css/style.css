@@ -376,7 +376,7 @@ html[data-theme=light] .fa-instagram{color:#c4327f!important}
   }
   .hero .badge{display:none}
 
-  .hero .rail{display:flex;flex-wrap:nowrap;justify-content:center;gap:calc(8.5*var(--u));margin-top:calc(22*var(--u))}
+  .hero .rail{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:calc(6*var(--u));margin-top:calc(22*var(--u))}
   .hero .rail a{
     position:relative;display:grid;place-items:center;
     flex:0 1 calc(46*var(--u));aspect-ratio:1;width:calc(46*var(--u));height:auto;
