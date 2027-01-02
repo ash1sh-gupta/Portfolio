@@ -405,3 +405,11 @@ html[data-theme=light] .fa-instagram{color:#c4327f!important}
   .hero,
   html[data-theme=light] .hero{background:none}
 }
+
+/* Phones: home and About share one page background */
+@media (max-width: 600px) {
+  .hero,
+  html[data-theme=light] .hero {
+    background: transparent;
+  }
+}
