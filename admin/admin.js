@@ -1122,10 +1122,10 @@
             listKey: 'projects',
             heading: 'Projects (Featured & Mini)',
             headingSettings: { title: 'Section heading', kickKey: 'projects_kick', headingKey: 'projects_heading' },
-            getThumbnail: i => i.kind === 'mini' ? i.image_url : null,
+            getThumbnail: i => i.image_url || null,
             describeItem: i => ({
               title: i.title,
-              subtitle: i.kind === 'mini' ? i.description : (i.tags || []).join(' · '),
+              subtitle: i.subtitle || i.description || (i.tags || []).join(' · '),
               chips: [i.kind === 'featured' ? 'Featured' : 'Mini card']
             }),
             onDeleteItem: async i => { if (i.image_url) await removeOldRepoFileIfManaged(i.image_url) },
@@ -1133,7 +1133,7 @@
               const wrap = el('div', 'form-grid')
               const row1 = el('div', 'form-row')
               const kindSel = document.createElement('select')
-              ;[['featured', 'Featured (text card)'], ['mini', 'Mini (image card)']].forEach(([val, lbl]) => {
+              ;[['featured', 'Featured (2-column card)'], ['mini', 'Mini (4-column card)']].forEach(([val, lbl]) => {
                 const o = document.createElement('option')
                 o.value = val
                 o.textContent = lbl
@@ -1141,57 +1141,43 @@
                 kindSel.appendChild(o)
               })
               const titleIn = textInput(existing?.title)
-              row1.append(field('Project type', kindSel), field('Title', titleIn))
+              row1.append(field('Project layout', kindSel), field('Title', titleIn))
 
-              const featGroup = el('div', 'form-grid')
-              const tagsIn = textInput((existing?.tags || []).join(', '), 'AWS Lambda, S3, DynamoDB')
-              const ptsIn = textArea((existing?.points || []).join('\n'), 'One bullet point per line', 4)
-              featGroup.append(field('Tech tags (comma-separated)', tagsIn), field('Bullet points (one per line)', ptsIn))
-
-              const miniGroup = el('div', 'form-grid')
-              const descIn = textInput(existing?.description, 'Short one-line summary')
-              const urlIn = textInput(existing?.project_url, 'https://...')
+              const subIn = textInput(existing?.subtitle || '', 'Short subtitle under title (optional)')
               const uploader = createImageUploader(existing?.image_url, 'projects', () => {})
               const altIn = textInput(existing?.image_alt || '')
-              miniGroup.append(field('Short description', descIn), field('Live project URL', urlIn), field('Card image', uploader.node), field('Image alt text', altIn))
+              const tagsIn = textInput((existing?.tags || []).join(', '), 'Java, Spring Boot, PostgreSQL, Gemini API')
+              const descIn = textArea(existing?.description || '', 'Project description', 3)
+              const ptsIn = textArea((existing?.points || []).join('\n'), 'Optional bullet points (one per line)', 4)
+              const urlIn = textInput(existing?.project_url || '', 'https://... (optional)')
 
-              const syncKind = () => {
-                const isMini = kindSel.value === 'mini'
-                featGroup.classList.toggle('hidden', isMini)
-                miniGroup.classList.toggle('hidden', !isMini)
-              }
-              kindSel.addEventListener('change', syncKind)
-              syncKind()
-
-              wrap.append(row1, featGroup, miniGroup)
+              wrap.append(
+                row1,
+                field('Subtitle (optional)', subIn),
+                field('Project photo (optional)', uploader.node),
+                field('Photo alt text', altIn),
+                field('Technology used (comma-separated)', tagsIn),
+                field('Project description', descIn),
+                field('Bullet points (one per line, optional)', ptsIn),
+                field('Live / GitHub URL (optional)', urlIn)
+              )
               return {
                 node: wrap,
                 getPayload: () => {
-                  const kind = kindSel.value
-                  if (kind === 'featured') {
-                    return {
-                      kind,
-                      title: titleIn.value.trim(),
-                      tags: commaToArray(tagsIn.value),
-                      points: linesToArray(ptsIn.value),
-                      description: null,
-                      image_url: null,
-                      project_url: null
-                    }
-                  }
-                  const safeUrl = sanitizeUrl(urlIn.value)
-                  if (!safeUrl) throw new Error('Project URL must be https: or local.')
+                  const safeUrl = sanitizeUrl(urlIn.value, true)
+                  if (safeUrl === null) throw new Error('Project URL must be https: or local.')
                   const safeImg = sanitizeUrl(uploader.getUrl(), true)
                   if (safeImg === null) throw new Error('Image URL is invalid.')
                   return {
-                    kind,
+                    kind: kindSel.value,
                     title: titleIn.value.trim(),
-                    description: descIn.value.trim(),
-                    project_url: safeUrl,
+                    subtitle: subIn.value.trim() || null,
+                    description: descIn.value.trim() || null,
+                    tags: commaToArray(tagsIn.value),
+                    points: linesToArray(ptsIn.value),
+                    project_url: safeUrl || null,
                     image_url: safeImg || null,
-                    image_alt: altIn.value.trim(),
-                    tags: [],
-                    points: []
+                    image_alt: altIn.value.trim()
                   }
                 }
               }
