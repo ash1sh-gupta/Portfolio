@@ -1022,21 +1022,42 @@
             listKey: 'education',
             heading: 'Education',
             subtitle: 'Displayed in the right column of the Work & Education section.',
-            describeItem: i => ({ title: i.degree, subtitle: `${i.period} · ${i.institution}` }),
+            describeItem: i => ({
+              title: i.degree,
+              subtitle: [i.period, i.institution, i.score].filter(Boolean).join(' · '),
+              chips: i.status ? [i.status] : []
+            }),
             buildFormFields: existing => {
               const wrap = el('div', 'form-grid')
-              const row = el('div', 'form-row')
+              const row1 = el('div', 'form-row')
               const periodIn = textInput(existing?.period, '2022 – 2024')
               const degIn = textInput(existing?.degree, 'MCA, Cloud Computing')
-              row.append(field('Period', periodIn), field('Degree / Program', degIn))
+              row1.append(field('Period', periodIn), field('Degree / Program', degIn))
               const instIn = textInput(existing?.institution, 'SAGE University, Bhopal')
-              wrap.append(row, field('Institution & details', instIn))
+              const row2 = el('div', 'form-row')
+              const scoreIn = textInput(existing?.score, 'e.g. 85.75%')
+              const statusSel = document.createElement('select')
+              ;[
+                ['', 'Select status (optional)'],
+                ['Currently Pursuing', 'Currently Pursuing'],
+                ['Completed', 'Completed']
+              ].forEach(([val, lbl]) => {
+                const o = document.createElement('option')
+                o.value = val
+                o.textContent = lbl
+                if ((existing?.status || '') === val) o.selected = true
+                statusSel.appendChild(o)
+              })
+              row2.append(field('Percentage / CGPA', scoreIn), field('Education Status', statusSel))
+              wrap.append(row1, field('Institution & details', instIn), row2)
               return {
                 node: wrap,
                 getPayload: () => ({
                   period: periodIn.value.trim(),
                   degree: degIn.value.trim(),
-                  institution: instIn.value.trim()
+                  institution: instIn.value.trim(),
+                  score: scoreIn.value.trim() || null,
+                  status: statusSel.value || null
                 })
               }
             }
