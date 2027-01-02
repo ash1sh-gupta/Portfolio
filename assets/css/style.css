@@ -49,7 +49,7 @@ nav{width:min(1240px,100% - 24px);margin:auto;display:flex;align-items:center;ju
   padding:122px 48px 40px;
 }
 #about .lead{font-family:Inter,system-ui,sans-serif;color:#c3bedb;font-size:1rem;line-height:1.78;max-width:none}
-#about .lead p{text-align:justify}
+#about .lead p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 #about .about-intro{font-size:1.22rem;font-weight:500;line-height:1.65;color:#f4f3fa;margin-bottom:0}
 #about .about-divider{width:76px;height:3px;border-radius:99px;background:linear-gradient(90deg,#8b7bff,#4fd8e8);margin:1.5rem 0}
 #about .about-body{color:#c3bedb;margin-bottom:0}
@@ -115,7 +115,7 @@ a.social:hover{border-color:#8b7bff;transform:translateY(-3px)}
 .exp-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
 .exp-status{padding:3px 10px;border-radius:99px;background:rgba(34,197,94,.16);color:#22c55e;font-size:.72rem;font-weight:700;letter-spacing:.06em}
 .exp-meta{margin-top:4px}
-#experience .points li{text-align:justify}
+#experience .points li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 html[data-theme=light] .exp-status{background:rgba(22,163,74,.14);color:#15803d}
 .edu-status{display:inline-block;margin-top:10px;padding:3px 11px;border-radius:99px;background:rgba(34,197,94,.16);color:#22c55e;font-size:.78rem;font-weight:600}
 .edu-score{font-family:'Space Grotesk',system-ui,sans-serif;font-size:1.45rem;font-weight:700;color:#f4f3fa;margin-top:8px;line-height:1.2}
