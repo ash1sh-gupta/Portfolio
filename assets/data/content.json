@@ -380,6 +380,20 @@
       "is_landscape": false,
       "is_visible": true,
       "id": "ach-1"
+    },
+    {
+      "kind": "photo",
+      "kicker": "CERTIFICATION",
+      "title": "Introduction to Internet of Things",
+      "issuer": "NPTEL · IIT Kharagpur",
+      "date": "Oct 2026",
+      "subtitle": "Consolidated score: 78% · 12-week course (4 credits) · Roll No: NPTEL26CS161MANUAL0005773",
+      "credential_url": "https://beta.nptel.ac.in/verify/NOC-6WWA-3VCE-ZTV62",
+      "image_url": "assets/img/upload-achievements-1798887595648.webp",
+      "image_alt": "Introduction to Internet of Things",
+      "is_landscape": true,
+      "is_visible": true,
+      "id": "achievements-myeb8u88-gxm4"
     }
   ],
   "gallery_items": [
