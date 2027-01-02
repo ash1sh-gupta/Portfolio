@@ -995,22 +995,43 @@
             listKey: 'experiences',
             heading: 'Experience',
             headingSettings: { title: 'Work & Education heading', kickKey: 'experience_kick', headingKey: 'experience_heading' },
-            describeItem: i => ({ title: `${i.role} — ${i.organization}`, subtitle: i.period }),
+            describeItem: i => ({
+              title: `${i.role} — ${i.organization}`,
+              subtitle: [i.period, i.location_type].filter(Boolean).join(' · '),
+              chips: i.status ? [i.status] : []
+            }),
             buildFormFields: existing => {
               const wrap = el('div', 'form-grid')
-              const row = el('div', 'form-row')
-              const periodIn = textInput(existing?.period, 'April 2024 – Present')
-              const roleIn = textInput(existing?.role, 'Assistant Professor')
-              row.append(field('Period', periodIn), field('Role', roleIn))
-              const orgIn = textInput(existing?.organization, 'Parul University, Vadodara')
+              const row1 = el('div', 'form-row')
+              const periodIn = textInput(existing?.period, 'DEC 2026 – MAR 2027')
+              const roleIn = textInput(existing?.role, 'Java Full Stack Developer Intern')
+              row1.append(field('Period', periodIn), field('Role', roleIn))
+              const row2 = el('div', 'form-row')
+              const orgIn = textInput(existing?.organization, 'Kodesphere IT Solutions Pvt. Ltd.')
+              const locIn = textInput(existing?.location_type, 'Bengaluru, India · Internship')
+              row2.append(field('Organization', orgIn), field('Location & type (optional)', locIn))
+              const statusSel = document.createElement('select')
+              ;[
+                ['', 'None'],
+                ['IN PROGRESS', 'IN PROGRESS'],
+                ['COMPLETED', 'COMPLETED']
+              ].forEach(([val, lbl]) => {
+                const o = document.createElement('option')
+                o.value = val
+                o.textContent = lbl
+                if ((existing?.status || '') === val) o.selected = true
+                statusSel.appendChild(o)
+              })
               const ptsIn = textArea((existing?.points || []).join('\n'), 'One bullet point per line', 6)
-              wrap.append(row, field('Organization', orgIn), field('Bullet points (one per line)', ptsIn))
+              wrap.append(row1, row2, field('Status badge (optional)', statusSel), field('Bullet points (one per line)', ptsIn))
               return {
                 node: wrap,
                 getPayload: () => ({
                   period: periodIn.value.trim(),
                   role: roleIn.value.trim(),
                   organization: orgIn.value.trim(),
+                  location_type: locIn.value.trim() || null,
+                  status: statusSel.value || null,
                   points: linesToArray(ptsIn.value)
                 })
               }

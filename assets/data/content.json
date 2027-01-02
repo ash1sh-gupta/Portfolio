@@ -210,19 +210,17 @@
   "experiences": [
     {
       "id": "exp-1",
-      "period": "April 2024 – Present",
-      "role": "Assistant Professor",
-      "organization": "Parul University, Vadodara",
+      "period": "DEC 2026 – MAR 2027",
+      "role": "Java Full Stack Developer Intern",
+      "organization": "Kodesphere IT Solutions Pvt. Ltd.",
+      "location_type": "Bengaluru, India · Internship",
+      "status": "IN PROGRESS",
       "points": [
-        "Teach Cloud Computing, Virtualization and Software Engineering to B.Tech students.",
-        "Deliver AWS Cloud Foundations, Linux, Networking and Git & GitHub training.",
-        "Conducted a Masterclass on Cloud Computing & AWS.",
-        "Authored the undergraduate Virtualization and Cloud Computing curriculum with hands-on AWS labs.",
-        "Led internship coordination for 1,500 students with an 85% placement rate.",
-        "Guide final-year students on projects, research papers and viva preparation.",
-        "Maintain UGC, NAAC and IQAC compliance documentation."
+        "Gaining hands-on experience in full-stack application development.",
+        "Working across Java, Spring Boot, frontend technologies and databases.",
+        "Exploring real-world software development and collaborative workflows."
       ],
-      "is_visible": false
+      "is_visible": true
     }
   ],
   "education": [

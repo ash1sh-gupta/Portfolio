@@ -528,9 +528,13 @@
 
   function buildExperienceCard(exp) {
     const card = el('div', 'card')
-    card.appendChild(el('p', 'when', exp.period))
+    const top = el('div', 'exp-top')
+    top.appendChild(el('p', 'when', exp.period))
+    if (exp.status) top.appendChild(el('span', 'exp-status', exp.status))
+    card.appendChild(top)
     card.appendChild(el('h3', null, exp.role))
     card.appendChild(el('p', null, exp.organization))
+    if (exp.location_type) card.appendChild(el('p', 'exp-meta', exp.location_type))
     const ul = el('ul', 'points')
     ;(Array.isArray(exp.points) ? exp.points : []).forEach(pt => ul.appendChild(el('li', null, pt)))
     card.appendChild(ul)
