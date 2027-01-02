@@ -492,8 +492,16 @@
             if (item.is_landscape) img.className = 'landscape'
             fig.appendChild(img)
             const cap = document.createElement('figcaption')
+            if (item.kicker) cap.appendChild(el('p', 'when', item.kicker))
             cap.appendChild(el('h3', null, item.title))
-            cap.appendChild(el('p', null, item.subtitle))
+            const meta = [item.issuer, item.date, item.subtitle].filter(Boolean).join(' · ')
+            if (meta) cap.appendChild(el('p', null, meta))
+            if (item.credential_url) {
+              const link = el('a', 'btn', 'Verify credential →')
+              link.style.marginTop = '12px'
+              applyLinkAttrs(link, item.credential_url)
+              cap.appendChild(link)
+            }
             fig.appendChild(cap)
             two.appendChild(fig)
           })
@@ -506,7 +514,14 @@
             const card = el('div', 'card')
             if (item.kicker) card.appendChild(el('p', 'when', item.kicker))
             card.appendChild(el('h3', null, item.title))
-            card.appendChild(el('p', null, item.subtitle))
+            const meta = [item.issuer, item.date, item.subtitle].filter(Boolean).join(' · ')
+            if (meta) card.appendChild(el('p', null, meta))
+            if (item.credential_url) {
+              const link = el('a', 'btn', 'Verify credential →')
+              link.style.marginTop = '12px'
+              applyLinkAttrs(link, item.credential_url)
+              card.appendChild(link)
+            }
             three.appendChild(card)
           })
           wrap.appendChild(three)

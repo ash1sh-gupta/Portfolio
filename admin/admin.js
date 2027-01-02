@@ -40,7 +40,7 @@
     btn.addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'
       applyTheme(next)
-      try { localStorage.setItem('theme', next) } catch (e) {}
+      try { localStorage.setItem('theme', next) } catch (e) { }
     })
   })
 
@@ -580,7 +580,7 @@
         if (info.subtitle) meta.appendChild(el('p', null, info.subtitle))
         const badges = el('div', 'item-badges')
         badges.appendChild(el('span', `chip${visible ? '' : ' off'}`, visible ? 'Visible' : 'Hidden'))
-        ;(info.chips || []).forEach(c => badges.appendChild(el('span', 'chip', c)))
+          ; (info.chips || []).forEach(c => badges.appendChild(el('span', 'chip', c)))
         meta.appendChild(badges)
         card.appendChild(meta)
 
@@ -671,7 +671,7 @@
     row3.append(field('Primary CTA label', ctaLabel), field('Primary CTA link', ctaUrl))
 
     const heroAlt = textInput(s.hero_image_alt)
-    const uploader = createImageUploader(s.hero_image_url, 'hero', () => {})
+    const uploader = createImageUploader(s.hero_image_url, 'hero', () => { })
 
     const saveBtn = el('button', 'btn solid', 'Save Profile & Hero')
     saveBtn.type = 'submit'
@@ -735,7 +735,7 @@
     const heading = textInput(s.about_heading)
     row.append(field('Section label', kick), field('Heading (*word* = gradient)', heading))
 
-    const uploader = createImageUploader(s.about_image_url, 'about', () => {})
+    const uploader = createImageUploader(s.about_image_url, 'about', () => { })
     const alt = textInput(s.about_image_alt)
     const paras = textArea((s.about_paragraphs || []).join('\n\n'), 'One paragraph per line', 6)
 
@@ -910,13 +910,13 @@
               const subIn = textInput(existing?.subtitle, 'EC2 · S3 · Lambda · IAM')
               row.append(field('Title', titleIn), field('Subtitle', subIn))
               const posSel = document.createElement('select')
-              ;['top', 'bottom'].forEach(p => {
-                const o = document.createElement('option')
-                o.value = p
-                o.textContent = p === 'top' ? 'Top right' : 'Bottom left'
-                if ((existing?.position || 'top') === p) o.selected = true
-                posSel.appendChild(o)
-              })
+                ;['top', 'bottom'].forEach(p => {
+                  const o = document.createElement('option')
+                  o.value = p
+                  o.textContent = p === 'top' ? 'Top right' : 'Bottom left'
+                  if ((existing?.position || 'top') === p) o.selected = true
+                  posSel.appendChild(o)
+                })
               wrap.append(row, field('Position', posSel))
               return {
                 node: wrap,
@@ -1011,17 +1011,17 @@
               const locIn = textInput(existing?.location_type, 'Bengaluru, India · Internship')
               row2.append(field('Organization', orgIn), field('Location & type (optional)', locIn))
               const statusSel = document.createElement('select')
-              ;[
-                ['', 'None'],
-                ['IN PROGRESS', 'IN PROGRESS'],
-                ['COMPLETED', 'COMPLETED']
-              ].forEach(([val, lbl]) => {
-                const o = document.createElement('option')
-                o.value = val
-                o.textContent = lbl
-                if ((existing?.status || '') === val) o.selected = true
-                statusSel.appendChild(o)
-              })
+                ;[
+                  ['', 'None'],
+                  ['IN PROGRESS', 'IN PROGRESS'],
+                  ['COMPLETED', 'COMPLETED']
+                ].forEach(([val, lbl]) => {
+                  const o = document.createElement('option')
+                  o.value = val
+                  o.textContent = lbl
+                  if ((existing?.status || '') === val) o.selected = true
+                  statusSel.appendChild(o)
+                })
               const ptsIn = textArea((existing?.points || []).join('\n'), 'One bullet point per line', 6)
               wrap.append(row1, row2, field('Status badge (optional)', statusSel), field('Bullet points (one per line)', ptsIn))
               return {
@@ -1058,17 +1058,17 @@
               const row2 = el('div', 'form-row')
               const scoreIn = textInput(existing?.score, 'e.g. 85.75%')
               const statusSel = document.createElement('select')
-              ;[
-                ['', 'Select status (optional)'],
-                ['Currently Pursuing', 'Currently Pursuing'],
-                ['Completed', 'Completed']
-              ].forEach(([val, lbl]) => {
-                const o = document.createElement('option')
-                o.value = val
-                o.textContent = lbl
-                if ((existing?.status || '') === val) o.selected = true
-                statusSel.appendChild(o)
-              })
+                ;[
+                  ['', 'Select status (optional)'],
+                  ['Currently Pursuing', 'Currently Pursuing'],
+                  ['Completed', 'Completed']
+                ].forEach(([val, lbl]) => {
+                  const o = document.createElement('option')
+                  o.value = val
+                  o.textContent = lbl
+                  if ((existing?.status || '') === val) o.selected = true
+                  statusSel.appendChild(o)
+                })
               row2.append(field('Percentage / CGPA', scoreIn), field('Education Status', statusSel))
               wrap.append(row1, field('Institution & details', instIn), row2)
               return {
@@ -1148,18 +1148,18 @@
               const wrap = el('div', 'form-grid')
               const row1 = el('div', 'form-row')
               const kindSel = document.createElement('select')
-              ;[['featured', 'Featured (2-column card)'], ['mini', 'Mini (4-column card)']].forEach(([val, lbl]) => {
-                const o = document.createElement('option')
-                o.value = val
-                o.textContent = lbl
-                if ((existing?.kind || 'featured') === val) o.selected = true
-                kindSel.appendChild(o)
-              })
+                ;[['featured', 'Featured (2-column card)'], ['mini', 'Mini (4-column card)']].forEach(([val, lbl]) => {
+                  const o = document.createElement('option')
+                  o.value = val
+                  o.textContent = lbl
+                  if ((existing?.kind || 'featured') === val) o.selected = true
+                  kindSel.appendChild(o)
+                })
               const titleIn = textInput(existing?.title)
               row1.append(field('Project layout', kindSel), field('Title', titleIn))
 
               const subIn = textInput(existing?.subtitle || '', 'Short subtitle under title (optional)')
-              const uploader = createImageUploader(existing?.image_url, 'projects', () => {})
+              const uploader = createImageUploader(existing?.image_url, 'projects', () => { })
               const altIn = textInput(existing?.image_alt || '')
               const tagsIn = textInput((existing?.tags || []).join(', '), 'Java, Spring Boot, PostgreSQL, Gemini API')
               const descIn = textArea(existing?.description || '', 'Project description', 3)
@@ -1202,62 +1202,95 @@
         case 'achievements':
           await renderListManager({
             listKey: 'achievements',
-            heading: 'Achievements (Photo & Text)',
+            heading: 'Achievements (Awards, Hackathons & Certifications)',
+            subtitle: 'Reserve this for awards, hackathon wins, rankings, certifications, or formal recognitions.',
             headingSettings: { title: 'Section heading', kickKey: 'achievements_kick', headingKey: 'achievements_heading' },
             getThumbnail: i => i.kind === 'photo' ? i.image_url : null,
             describeItem: i => ({
               title: i.title,
-              subtitle: i.subtitle,
-              chips: [i.kind === 'photo' ? (i.is_landscape ? 'Photo (Landscape 3:2)' : 'Photo') : `Text (${i.kicker || ''})`]
+              subtitle: [i.issuer, i.date, i.subtitle].filter(Boolean).join(' · '),
+              chips: [
+                i.kind === 'photo' ? (i.is_landscape ? 'Photo (Landscape 3:2)' : 'Photo') : 'Text',
+                ...(i.kicker ? [i.kicker] : [])
+              ]
             }),
             onDeleteItem: async i => { if (i.image_url) await removeOldRepoFileIfManaged(i.image_url) },
             buildFormFields: existing => {
               const wrap = el('div', 'form-grid')
               const row1 = el('div', 'form-row')
               const kindSel = document.createElement('select')
-              ;[['photo', 'Photo card'], ['text', 'Text card']].forEach(([val, lbl]) => {
-                const o = document.createElement('option')
-                o.value = val
-                o.textContent = lbl
-                if ((existing?.kind || 'photo') === val) o.selected = true
-                kindSel.appendChild(o)
+                ;[['photo', 'Photo card'], ['text', 'Text card']].forEach(([val, lbl]) => {
+                  const o = document.createElement('option')
+                  o.value = val
+                  o.textContent = lbl
+                  if ((existing?.kind || 'photo') === val) o.selected = true
+                  kindSel.appendChild(o)
+                })
+              const kickerIn = textInput(existing?.kicker || '', 'AWARD, HACKATHON WIN, RANKING, CERTIFICATION...')
+              kickerIn.setAttribute('list', 'ach-kicker-list')
+              const dl = document.createElement('datalist')
+              dl.id = 'ach-kicker-list'
+              ;['AWARD', 'HACKATHON WIN', 'RANKING', 'CERTIFICATION', 'FORMAL RECOGNITION', 'RESEARCH', 'ELIGIBILITY'].forEach(k => {
+                const opt = document.createElement('option')
+                opt.value = k
+                dl.appendChild(opt)
               })
-              const titleIn = textInput(existing?.title)
-              row1.append(field('Achievement type', kindSel), field('Title', titleIn))
+              const kickerWrap = field('Category / Kicker (uppercase label)', kickerIn)
+              kickerWrap.appendChild(dl)
+              row1.append(field('Card type', kindSel), kickerWrap)
 
-              const subIn = textInput(existing?.subtitle)
-              const kickerIn = textInput(existing?.kicker, 'ELIGIBILITY / RESEARCH / CERTIFICATIONS')
-              const kickerWrap = field('Kicker (uppercase label)', kickerIn)
+              const titleIn = textInput(existing?.title, 'e.g. 1st Place — Smart India Hackathon')
+              const row2 = el('div', 'form-row')
+              const issuerIn = textInput(existing?.issuer || '', 'e.g. AWS / Parul University / SIH')
+              const dateIn = textInput(existing?.date || '', 'e.g. 2026 or Dec 2026')
+              row2.append(field('Issuing organization / Event (optional)', issuerIn), field('Date / Year (optional)', dateIn))
+
+              const subIn = textInput(existing?.subtitle, 'e.g. National Winner · Cloud Track')
+              const credIn = textInput(existing?.credential_url || '', 'https://... (optional verification / certificate link)')
 
               const photoGroup = el('div', 'form-grid')
-              const uploader = createImageUploader(existing?.image_url, 'achievements', () => {})
+              const uploader = createImageUploader(existing?.image_url, 'achievements', () => { })
               const altIn = textInput(existing?.image_alt)
               const landLabel = el('label', 'check-row')
               const landCheck = document.createElement('input')
               landCheck.type = 'checkbox'
               landCheck.checked = !!existing?.is_landscape
               landLabel.append(landCheck, document.createTextNode('Landscape aspect ratio (3:2 on mobile, e.g. certificates)'))
-              photoGroup.append(field('Photo', uploader.node), field('Alt text', altIn), landLabel)
+              photoGroup.append(field('Photo / Certificate image', uploader.node), field('Alt text', altIn), landLabel)
 
               const syncKind = () => {
                 const isPhoto = kindSel.value === 'photo'
                 photoGroup.classList.toggle('hidden', !isPhoto)
-                kickerWrap.classList.toggle('hidden', isPhoto)
               }
               kindSel.addEventListener('change', syncKind)
               syncKind()
 
-              wrap.append(row1, field('Subtitle', subIn), kickerWrap, photoGroup)
+              wrap.append(
+                row1,
+                field('Title', titleIn),
+                row2,
+                field('Details / Subtitle', subIn),
+                field('Credential / Verification URL (optional)', credIn),
+                photoGroup
+              )
               return {
                 node: wrap,
                 getPayload: () => {
                   const kind = kindSel.value
+                  const safeCred = sanitizeUrl(credIn.value, true)
+                  if (safeCred === null) throw new Error('Credential URL must be https: or local.')
+                  const common = {
+                    kind,
+                    kicker: kickerIn.value.trim().toUpperCase() || null,
+                    title: titleIn.value.trim(),
+                    issuer: issuerIn.value.trim() || null,
+                    date: dateIn.value.trim() || null,
+                    subtitle: subIn.value.trim(),
+                    credential_url: safeCred || null
+                  }
                   if (kind === 'text') {
                     return {
-                      kind,
-                      kicker: kickerIn.value.trim(),
-                      title: titleIn.value.trim(),
-                      subtitle: subIn.value.trim(),
+                      ...common,
                       image_url: null,
                       image_alt: null,
                       is_landscape: false
@@ -1266,10 +1299,7 @@
                   const safeImg = sanitizeUrl(uploader.getUrl())
                   if (!safeImg) throw new Error('Valid photo URL is required.')
                   return {
-                    kind,
-                    kicker: null,
-                    title: titleIn.value.trim(),
-                    subtitle: subIn.value.trim(),
+                    ...common,
                     image_url: safeImg,
                     image_alt: altIn.value.trim() || titleIn.value.trim(),
                     is_landscape: landCheck.checked
@@ -1289,7 +1319,7 @@
             onDeleteItem: async i => { if (i.image_url) await removeOldRepoFileIfManaged(i.image_url) },
             buildFormFields: existing => {
               const wrap = el('div', 'form-grid')
-              const uploader = createImageUploader(existing?.image_url, 'gallery', () => {})
+              const uploader = createImageUploader(existing?.image_url, 'gallery', () => { })
               const row = el('div', 'form-row')
               const capIn = textInput(existing?.caption, 'On campus')
               const altIn = textInput(existing?.alt, 'On campus')
@@ -1402,7 +1432,7 @@
   // Auth & Boot
   function prefillLoginFields() {
     let saved = {}
-    try { saved = JSON.parse(localStorage.getItem('portfolio_gh_repo') || '{}') } catch (e) {}
+    try { saved = JSON.parse(localStorage.getItem('portfolio_gh_repo') || '{}') } catch (e) { }
     const defOwner = cfg.GITHUB_OWNER && !cfg.GITHUB_OWNER.includes('YOUR_') ? cfg.GITHUB_OWNER : ''
     const defRepo = cfg.GITHUB_REPO && !cfg.GITHUB_REPO.includes('YOUR_') ? cfg.GITHUB_REPO : ''
     loginOwner.value = saved.owner || defOwner
@@ -1435,7 +1465,7 @@
       try {
         localStorage.setItem('portfolio_gh_repo', JSON.stringify({ owner: creds.owner, repo: creds.repo, branch: creds.branch }))
         sessionStorage.setItem(SESSION_KEY, JSON.stringify(creds))
-      } catch (e) {}
+      } catch (e) { }
       await bootWithAuth(creds)
     } catch (err) {
       loginError.textContent = err.message || 'Sign in failed.'
@@ -1450,7 +1480,7 @@
     auth = null
     contentCache = null
     contentSha = null
-    try { sessionStorage.removeItem(SESSION_KEY) } catch (e) {}
+    try { sessionStorage.removeItem(SESSION_KEY) } catch (e) { }
     loginToken.value = ''
     loginView.classList.remove('hidden')
     appView.classList.add('hidden')
@@ -1459,14 +1489,14 @@
   async function init() {
     prefillLoginFields()
     let sessionCreds = null
-    try { sessionCreds = JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null') } catch (e) {}
+    try { sessionCreds = JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null') } catch (e) { }
     if (sessionCreds && sessionCreds.owner && sessionCreds.repo && sessionCreds.token) {
       try {
         await verifyGitHubAccess(sessionCreds)
         await bootWithAuth(sessionCreds)
         return
       } catch (e) {
-        try { sessionStorage.removeItem(SESSION_KEY) } catch (err) {}
+        try { sessionStorage.removeItem(SESSION_KEY) } catch (err) { }
       }
     }
   }
