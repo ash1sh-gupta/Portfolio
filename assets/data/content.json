@@ -227,13 +227,6 @@
   ],
   "education": [
     {
-      "id": "edu-1",
-      "period": "2024 – 2026",
-      "degree": "M.Tech, Computer Science (Cloud Computing)",
-      "institution": "Gyanveer University, Sagar",
-      "is_visible": false
-    },
-    {
       "id": "edu-2",
       "period": "2022 – 2024",
       "degree": "MCA, Cloud Computing",
