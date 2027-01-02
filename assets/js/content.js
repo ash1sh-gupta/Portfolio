@@ -347,6 +347,14 @@
           ; (data.publications || []).forEach((pub, idx) => {
             const card = el('div', 'card')
             if (idx > 0) card.style.marginTop = '20px'
+            if (pub.image_url) {
+              const img = document.createElement('img')
+              img.className = 'proj-cover'
+              img.src = sanitizeUrl(pub.image_url, '')
+              img.alt = pub.image_alt || pub.title || ''
+              img.loading = 'lazy'
+              card.appendChild(img)
+            }
             card.appendChild(el('h3', null, pub.title))
             card.appendChild(el('p', null, pub.venue))
             const ul = el('ul', 'points')
