@@ -382,16 +382,6 @@
       "id": "ach-1"
     },
     {
-      "id": "ach-2",
-      "kind": "photo",
-      "title": "Professional Competence in Sustainability",
-      "subtitle": "Certificate · Parul University",
-      "image_url": "assets/img/certificate.webp",
-      "image_alt": "Professional Competence in Sustainability",
-      "is_landscape": true,
-      "is_visible": false
-    },
-    {
       "id": "ach-3",
       "kind": "text",
       "kicker": "ELIGIBILITY",
