@@ -178,36 +178,36 @@
       const rail = heroSection.querySelector('.rail')
       if (rail) {
         rail.textContent = ''
-        ;(data.social_links || []).forEach(item => {
-          const a = document.createElement('a')
-          applyLinkAttrs(a, item.url)
-          a.setAttribute('aria-label', item.label || '')
-          a.setAttribute('title', item.label || '')
-          const icon = el('i', sanitizeIconClass(item.icon_class))
-          icon.setAttribute('aria-hidden', 'true')
-          a.appendChild(icon)
-          if (item.badge_number) {
-            a.appendChild(el('sup', null, String(item.badge_number)))
-          }
-          rail.appendChild(a)
-        })
+          ; (data.social_links || []).forEach(item => {
+            const a = document.createElement('a')
+            applyLinkAttrs(a, item.url)
+            a.setAttribute('aria-label', item.label || '')
+            a.setAttribute('title', item.label || '')
+            const icon = el('i', sanitizeIconClass(item.icon_class))
+            icon.setAttribute('aria-hidden', 'true')
+            a.appendChild(icon)
+            if (item.badge_number) {
+              a.appendChild(el('sup', null, String(item.badge_number)))
+            }
+            rail.appendChild(a)
+          })
       }
 
       const statsEl = heroSection.querySelector('.stats')
       if (statsEl) {
         statsEl.textContent = ''
-        ;(data.stats || []).forEach(st => {
-          const d = document.createElement('div')
-          if (st.icon_class) {
-            const icon = el('i', `stat-icon ${sanitizeIconClass(st.icon_class)}`)
-            icon.style.color = sanitizeColor(st.icon_color)
-            icon.setAttribute('aria-hidden', 'true')
-            d.appendChild(icon)
-          }
-          d.appendChild(el('b', null, st.value))
-          d.appendChild(el('span', null, st.label))
-          statsEl.appendChild(d)
-        })
+          ; (data.stats || []).forEach(st => {
+            const d = document.createElement('div')
+            if (st.icon_class) {
+              const icon = el('i', `stat-icon ${sanitizeIconClass(st.icon_class)}`)
+              icon.style.color = sanitizeColor(st.icon_color)
+              icon.setAttribute('aria-hidden', 'true')
+              d.appendChild(icon)
+            }
+            d.appendChild(el('b', null, st.value))
+            d.appendChild(el('span', null, st.label))
+            statsEl.appendChild(d)
+          })
       }
 
       const shot = heroSection.querySelector('.shot')
@@ -220,13 +220,13 @@
         img.height = 1402
         shot.appendChild(img)
 
-        ;(data.badges || []).forEach(b => {
-          const pos = b.position === 'bottom' ? 'bottom' : 'top'
-          const cap = el('figcaption', `badge ${pos}`)
-          cap.appendChild(el('b', null, b.title))
-          cap.appendChild(el('span', null, b.subtitle))
-          shot.appendChild(cap)
-        })
+          ; (data.badges || []).forEach(b => {
+            const pos = b.position === 'bottom' ? 'bottom' : 'top'
+            const cap = el('figcaption', `badge ${pos}`)
+            cap.appendChild(el('b', null, b.title))
+            cap.appendChild(el('span', null, b.subtitle))
+            shot.appendChild(cap)
+          })
       }
     }
 
@@ -283,14 +283,14 @@
       const grid = skillsSec.querySelector('.grid.two')
       if (grid) {
         grid.textContent = ''
-        ;(data.skill_categories || []).forEach(cat => {
-          const card = el('div', 'card')
-          card.appendChild(el('h3', null, cat.title))
-          const ul = el('ul', 'tags')
-          ;(Array.isArray(cat.tags) ? cat.tags : []).forEach(tag => ul.appendChild(el('li', null, tag)))
-          card.appendChild(ul)
-          grid.appendChild(card)
-        })
+          ; (data.skill_categories || []).forEach(cat => {
+            const card = el('div', 'card')
+            card.appendChild(el('h3', null, cat.title))
+            const ul = el('ul', 'tags')
+              ; (Array.isArray(cat.tags) ? cat.tags : []).forEach(tag => ul.appendChild(el('li', null, tag)))
+            card.appendChild(ul)
+            grid.appendChild(card)
+          })
       }
     }
 
@@ -315,21 +315,21 @@
         }
 
         const eduCol = el('div', 'grid')
-        ;(data.education || []).forEach(ed => {
-          const card = el('div', 'card')
-          card.appendChild(el('p', 'when', ed.period))
-          card.appendChild(el('h3', null, ed.degree))
-          card.appendChild(el('p', null, ed.institution))
-          if (ed.status === 'Currently Pursuing' || (ed.status && !ed.score)) {
-            card.appendChild(el('span', 'edu-status', ed.status))
-          }
-          if (ed.score) {
-            const num = parseFloat(String(ed.score).replace(/[^0-9.]/g, ''))
-            const isHigh = !Number.isNaN(num) && (String(ed.score).includes('%') ? num >= 80 : num >= 8)
-            card.appendChild(el('p', `edu-score${isHigh ? ' high' : ''}`, ed.score))
-          }
-          eduCol.appendChild(card)
-        })
+          ; (data.education || []).forEach(ed => {
+            const card = el('div', 'card')
+            card.appendChild(el('p', 'when', ed.period))
+            card.appendChild(el('h3', null, ed.degree))
+            card.appendChild(el('p', null, ed.institution))
+            if (ed.status === 'Currently Pursuing' || (ed.status && !ed.score)) {
+              card.appendChild(el('span', 'edu-status', ed.status))
+            }
+            if (ed.score) {
+              const num = parseFloat(String(ed.score).replace(/[^0-9.]/g, ''))
+              const isHigh = !Number.isNaN(num) && (String(ed.score).includes('%') ? num >= 80 : num >= 8)
+              card.appendChild(el('p', `edu-score${isHigh ? ' high' : ''}`, ed.score))
+            }
+            eduCol.appendChild(card)
+          })
         outerGrid.appendChild(eduCol)
       }
     }
@@ -344,21 +344,21 @@
         const h2 = document.createElement('h2')
         renderFormattedText(h2, s.research_heading)
         wrap.appendChild(h2)
-        ;(data.publications || []).forEach((pub, idx) => {
-          const card = el('div', 'card')
-          if (idx > 0) card.style.marginTop = '20px'
-          card.appendChild(el('h3', null, pub.title))
-          card.appendChild(el('p', null, pub.venue))
-          const ul = el('ul', 'points')
-          ;(Array.isArray(pub.points) ? pub.points : []).forEach(pt => ul.appendChild(el('li', null, pt)))
-          card.appendChild(ul)
-          if (pub.paper_url) {
-            const btn = el('a', 'btn', pub.button_label || 'Read paper →')
-            applyLinkAttrs(btn, pub.paper_url)
-            card.appendChild(btn)
-          }
-          wrap.appendChild(card)
-        })
+          ; (data.publications || []).forEach((pub, idx) => {
+            const card = el('div', 'card')
+            if (idx > 0) card.style.marginTop = '20px'
+            card.appendChild(el('h3', null, pub.title))
+            card.appendChild(el('p', null, pub.venue))
+            const ul = el('ul', 'points')
+              ; (Array.isArray(pub.points) ? pub.points : []).forEach(pt => ul.appendChild(el('li', null, pt)))
+            card.appendChild(ul)
+            if (pub.paper_url) {
+              const btn = el('a', 'btn', pub.button_label || 'Read paper →')
+              applyLinkAttrs(btn, pub.paper_url)
+              card.appendChild(btn)
+            }
+            wrap.appendChild(card)
+          })
       }
     }
 
@@ -377,7 +377,7 @@
         const mini = (data.projects || []).filter(p => p.kind === 'mini')
 
         if (featured.length) {
-          const two = el('div', 'grid two')
+          const two = el('div', 'grid two proj-grid')
           featured.forEach(p => {
             const card = el('div', 'card proj-card')
             if (p.image_url) {
@@ -395,15 +395,33 @@
             if (p.description) {
               card.appendChild(el('p', 'proj-desc', p.description))
             }
-            if (Array.isArray(p.points) && p.points.length) {
+            const hasPoints = Array.isArray(p.points) && p.points.length > 0
+            if (hasPoints) {
               const pts = el('ul', 'points')
               p.points.forEach(pt => pts.appendChild(el('li', null, pt)))
               card.appendChild(pts)
             }
-            if (Array.isArray(p.tags) && p.tags.length) {
+            const tagsArr = Array.isArray(p.tags) ? p.tags : []
+            if (tagsArr.length) {
               const tags = el('ul', 'tags')
-              p.tags.forEach(t => tags.appendChild(el('li', null, t)))
+              tagsArr.forEach(t => tags.appendChild(el('li', null, t)))
               card.appendChild(tags)
+            }
+            const needsToggle = hasPoints || tagsArr.length > 4 || (p.description && p.description.length > 100)
+            if (needsToggle) {
+              const toggleBtn = el('button', 'proj-toggle')
+              toggleBtn.type = 'button'
+              toggleBtn.setAttribute('aria-expanded', 'false')
+              const labelSpan = el('span', null, 'Read more')
+              const icon = el('i', 'fa-solid fa-chevron-down')
+              icon.setAttribute('aria-hidden', 'true')
+              toggleBtn.append(labelSpan, icon)
+              toggleBtn.addEventListener('click', () => {
+                const open = card.classList.toggle('expanded')
+                toggleBtn.setAttribute('aria-expanded', String(open))
+                labelSpan.textContent = open ? 'Show less' : 'Read more'
+              })
+              card.appendChild(toggleBtn)
             }
             if (p.project_url) {
               const link = el('a', 'btn proj-link', 'View project →')
@@ -498,16 +516,16 @@
       const grid = galSec.querySelector('.grid.four.gallery')
       if (grid) {
         grid.textContent = ''
-        ;(data.gallery_items || []).forEach(g => {
-          const fig = document.createElement('figure')
-          const img = document.createElement('img')
-          img.src = sanitizeUrl(g.image_url, '')
-          img.alt = g.alt || g.caption || ''
-          img.loading = 'lazy'
-          fig.appendChild(img)
-          fig.appendChild(el('figcaption', null, g.caption))
-          grid.appendChild(fig)
-        })
+          ; (data.gallery_items || []).forEach(g => {
+            const fig = document.createElement('figure')
+            const img = document.createElement('img')
+            img.src = sanitizeUrl(g.image_url, '')
+            img.alt = g.alt || g.caption || ''
+            img.loading = 'lazy'
+            fig.appendChild(img)
+            fig.appendChild(el('figcaption', null, g.caption))
+            grid.appendChild(fig)
+          })
       }
     }
 
@@ -521,30 +539,30 @@
       const grid = contactSec.querySelector('.merged > .grid.two')
       if (grid) {
         grid.textContent = ''
-        ;(data.connect_cards || []).forEach(c => {
-          const a = el('a', 'card social')
-          applyLinkAttrs(a, c.url)
-          const icon = el('i', sanitizeIconClass(c.icon_class))
-          icon.style.color = sanitizeColor(c.icon_color)
-          icon.setAttribute('aria-hidden', 'true')
-          a.appendChild(icon)
+          ; (data.connect_cards || []).forEach(c => {
+            const a = el('a', 'card social')
+            applyLinkAttrs(a, c.url)
+            const icon = el('i', sanitizeIconClass(c.icon_class))
+            icon.style.color = sanitizeColor(c.icon_color)
+            icon.setAttribute('aria-hidden', 'true')
+            a.appendChild(icon)
 
-          const span = document.createElement('span')
-          span.appendChild(el('b', null, c.title))
-          const small = document.createElement('small')
-          const sub = String(c.subtitle || '')
-          const atIdx = sub.indexOf('@')
-          if (atIdx > 0 && sub.includes('.')) {
-            small.appendChild(document.createTextNode(sub.slice(0, atIdx)))
-            small.appendChild(document.createElement('wbr'))
-            small.appendChild(document.createTextNode(sub.slice(atIdx)))
-          } else {
-            small.textContent = sub
-          }
-          span.appendChild(small)
-          a.appendChild(span)
-          grid.appendChild(a)
-        })
+            const span = document.createElement('span')
+            span.appendChild(el('b', null, c.title))
+            const small = document.createElement('small')
+            const sub = String(c.subtitle || '')
+            const atIdx = sub.indexOf('@')
+            if (atIdx > 0 && sub.includes('.')) {
+              small.appendChild(document.createTextNode(sub.slice(0, atIdx)))
+              small.appendChild(document.createElement('wbr'))
+              small.appendChild(document.createTextNode(sub.slice(atIdx)))
+            } else {
+              small.textContent = sub
+            }
+            span.appendChild(small)
+            a.appendChild(span)
+            grid.appendChild(a)
+          })
       }
       const form = contactSec.querySelector('form')
       if (form && s.formspree_endpoint) {
@@ -566,7 +584,7 @@
     card.appendChild(el('p', null, exp.organization))
     if (exp.location_type) card.appendChild(el('p', 'exp-meta', exp.location_type))
     const ul = el('ul', 'points')
-    ;(Array.isArray(exp.points) ? exp.points : []).forEach(pt => ul.appendChild(el('li', null, pt)))
+      ; (Array.isArray(exp.points) ? exp.points : []).forEach(pt => ul.appendChild(el('li', null, pt)))
     card.appendChild(ul)
     return card
   }
