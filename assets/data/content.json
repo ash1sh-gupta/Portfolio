@@ -227,13 +227,6 @@
   ],
   "education": [
     {
-      "id": "edu-2",
-      "period": "2022 – 2024",
-      "degree": "MCA, Cloud Computing",
-      "institution": "SAGE University, Bhopal · CGPA 9.23 · Gold Medalist",
-      "is_visible": false
-    },
-    {
       "id": "edu-3",
       "period": "2018 – 2021",
       "degree": "Bachelor of Computer Applications",
