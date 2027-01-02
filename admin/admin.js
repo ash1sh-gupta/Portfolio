@@ -1089,9 +1089,13 @@
             listKey: 'publications',
             heading: 'Research & Publications',
             headingSettings: { title: 'Section heading', kickKey: 'research_kick', headingKey: 'research_heading' },
+            getThumbnail: i => i.image_url || null,
             describeItem: i => ({ title: i.title, subtitle: i.venue }),
+            onDeleteItem: async i => { if (i.image_url) await removeOldRepoFileIfManaged(i.image_url) },
             buildFormFields: existing => {
               const wrap = el('div', 'form-grid')
+              const uploader = createImageUploader(existing?.image_url, 'research', () => {})
+              const altIn = textInput(existing?.image_alt || '')
               const titleIn = textInput(existing?.title)
               const venueIn = textInput(existing?.venue)
               const ptsIn = textArea((existing?.points || []).join('\n'), 'One bullet point per line', 4)
@@ -1099,13 +1103,24 @@
               const urlIn = textInput(existing?.paper_url, 'https://doi.org/...')
               const btnIn = textInput(existing?.button_label || 'Read paper →')
               row.append(field('Paper URL', urlIn), field('Button label', btnIn))
-              wrap.append(field('Paper title', titleIn), field('Journal / Venue', venueIn), field('Highlights (one per line)', ptsIn), row)
+              wrap.append(
+                field('Publication photo (optional)', uploader.node),
+                field('Photo alt text', altIn),
+                field('Paper title', titleIn),
+                field('Journal / Venue', venueIn),
+                field('Highlights (one per line)', ptsIn),
+                row
+              )
               return {
                 node: wrap,
                 getPayload: () => {
                   const safe = sanitizeUrl(urlIn.value)
                   if (!safe) throw new Error('Paper URL must be https: or local.')
+                  const safeImg = sanitizeUrl(uploader.getUrl(), true)
+                  if (safeImg === null) throw new Error('Image URL is invalid.')
                   return {
+                    image_url: safeImg || null,
+                    image_alt: altIn.value.trim(),
                     title: titleIn.value.trim(),
                     venue: venueIn.value.trim(),
                     points: linesToArray(ptsIn.value),
