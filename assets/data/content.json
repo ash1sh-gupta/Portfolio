@@ -236,15 +236,6 @@
       "id": "edu-3"
     },
     {
-      "period": "2019",
-      "degree": "10th",
-      "institution": "Sahid Smarak Academy",
-      "score": "75%",
-      "status": "Completed",
-      "is_visible": true,
-      "id": "edu-4"
-    },
-    {
       "period": "2023 - 2027",
       "degree": "B.Tech",
       "institution": "Parul University",
@@ -252,6 +243,15 @@
       "status": "Currently Pursuing",
       "is_visible": true,
       "id": "education-mye3cnvq-uzd7"
+    },
+    {
+      "period": "2019",
+      "degree": "10th",
+      "institution": "Sahid Smarak Academy",
+      "score": "75%",
+      "status": "Completed",
+      "is_visible": true,
+      "id": "edu-4"
     }
   ],
   "publications": [
