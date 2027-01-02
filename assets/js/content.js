@@ -380,13 +380,33 @@
           const two = el('div', 'grid two')
           featured.forEach(p => {
             const card = el('div', 'card')
+            if (p.image_url) {
+              const img = document.createElement('img')
+              img.className = 'proj-cover'
+              img.src = sanitizeUrl(p.image_url, '')
+              img.alt = p.image_alt || p.title || ''
+              img.loading = 'lazy'
+              card.appendChild(img)
+            }
             card.appendChild(el('h3', null, p.title))
-            const tags = el('ul', 'tags')
-            ;(Array.isArray(p.tags) ? p.tags : []).forEach(t => tags.appendChild(el('li', null, t)))
-            card.appendChild(tags)
-            const pts = el('ul', 'points')
-            ;(Array.isArray(p.points) ? p.points : []).forEach(pt => pts.appendChild(el('li', null, pt)))
-            card.appendChild(pts)
+            if (Array.isArray(p.tags) && p.tags.length) {
+              const tags = el('ul', 'tags')
+              p.tags.forEach(t => tags.appendChild(el('li', null, t)))
+              card.appendChild(tags)
+            }
+            if (p.description) {
+              card.appendChild(el('p', 'proj-desc', p.description))
+            }
+            if (Array.isArray(p.points) && p.points.length) {
+              const pts = el('ul', 'points')
+              p.points.forEach(pt => pts.appendChild(el('li', null, pt)))
+              card.appendChild(pts)
+            }
+            if (p.project_url) {
+              const link = el('a', 'btn proj-link', 'View project →')
+              applyLinkAttrs(link, p.project_url)
+              card.appendChild(link)
+            }
             two.appendChild(card)
           })
           wrap.appendChild(two)
@@ -395,15 +415,22 @@
         if (mini.length) {
           const four = el('div', 'grid four')
           mini.forEach(p => {
-            const a = el('a', 'card proj')
-            applyLinkAttrs(a, p.project_url || '#')
-            const img = document.createElement('img')
-            img.src = sanitizeUrl(p.image_url, '')
-            img.alt = p.image_alt || ''
-            img.loading = 'lazy'
-            a.appendChild(img)
+            const a = el(p.project_url ? 'a' : 'div', 'card proj')
+            if (p.project_url) applyLinkAttrs(a, p.project_url)
+            if (p.image_url) {
+              const img = document.createElement('img')
+              img.src = sanitizeUrl(p.image_url, '')
+              img.alt = p.image_alt || ''
+              img.loading = 'lazy'
+              a.appendChild(img)
+            }
             a.appendChild(el('h3', null, p.title))
-            a.appendChild(el('p', null, p.description || ''))
+            if (Array.isArray(p.tags) && p.tags.length) {
+              const tags = el('ul', 'tags')
+              p.tags.forEach(t => tags.appendChild(el('li', null, t)))
+              a.appendChild(tags)
+            }
+            if (p.description) a.appendChild(el('p', null, p.description))
             four.appendChild(a)
           })
           wrap.appendChild(four)
