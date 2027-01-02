@@ -163,16 +163,19 @@
       "id": "sk-1"
     },
     {
-      "id": "sk-2",
-      "title": "Virtualization & Security",
+      "title": "Databases & Frontend",
       "tags": [
-        "VMware / Hypervisor concepts",
-        "Cloud Virtualization",
-        "AES-256",
-        "HMAC-SHA256",
-        "Secure Cloud Transmission"
+        "PostgreSQL",
+        "MySQL",
+        "DBMS",
+        "Database Design",
+        "HTML",
+        "CSS",
+        "Leaflet",
+        "Responsive Design"
       ],
-      "is_visible": true
+      "is_visible": true,
+      "id": "sk-2"
     },
     {
       "id": "sk-3",
