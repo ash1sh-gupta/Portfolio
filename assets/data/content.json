@@ -149,19 +149,15 @@
   ],
   "skill_categories": [
     {
-      "title": "Backend & Languages",
+      "title": "Backend Development",
       "tags": [
-        "Java",
         "Spring Boot",
         "Spring Data JPA",
         "Spring JDBC",
         "REST APIs",
         "HTTP",
         "Exception Handling",
-        "Layered Architecture",
-        "JavaScript",
-        "C",
-        "SQL"
+        "Layered Architecture"
       ],
       "is_visible": true,
       "id": "sk-1"
