@@ -42,27 +42,35 @@
   "stats": [
     {
       "id": "st-1",
-      "value": "1,500+",
-      "label": "Students coordinated",
-      "is_visible": false
+      "value": "4+",
+      "label": "Projects",
+      "icon_class": "fa-solid fa-code",
+      "icon_color": "#9333ea",
+      "is_visible": true
     },
     {
       "id": "st-2",
-      "value": "85%",
-      "label": "Placement rate",
-      "is_visible": false
+      "value": "Java",
+      "label": "Core",
+      "icon_class": "fa-solid fa-mug-hot",
+      "icon_color": "#7c3aed",
+      "is_visible": true
     },
     {
       "id": "st-3",
-      "value": "9.23",
-      "label": "MCA CGPA, Gold Medal",
-      "is_visible": false
+      "value": "Spring Boot",
+      "label": "Backend",
+      "icon_class": "fa-solid fa-leaf",
+      "icon_color": "#16a34a",
+      "is_visible": true
     },
     {
       "id": "st-4",
-      "value": "Scopus",
-      "label": "Indexed publication",
-      "is_visible": false
+      "value": "SQL",
+      "label": "Database",
+      "icon_class": "fa-solid fa-database",
+      "icon_color": "#2563eb",
+      "is_visible": true
     }
   ],
   "badges": [

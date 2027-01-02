@@ -40,7 +40,12 @@
       resume_url: '#',
       resume_label: 'Download résumé ↓'
     },
-    stats: [],
+    stats: [
+      { value: '4+', label: 'Projects', icon_class: 'fa-solid fa-code', icon_color: '#9333ea' },
+      { value: 'Java', label: 'Core', icon_class: 'fa-solid fa-mug-hot', icon_color: '#7c3aed' },
+      { value: 'Spring Boot', label: 'Backend', icon_class: 'fa-solid fa-leaf', icon_color: '#16a34a' },
+      { value: 'SQL', label: 'Database', icon_class: 'fa-solid fa-database', icon_color: '#2563eb' }
+    ],
     badges: [],
     social_links: [],
     skill_categories: [],
@@ -193,6 +198,12 @@
         statsEl.textContent = ''
         ;(data.stats || []).forEach(st => {
           const d = document.createElement('div')
+          if (st.icon_class) {
+            const icon = el('i', `stat-icon ${sanitizeIconClass(st.icon_class)}`)
+            icon.style.color = sanitizeColor(st.icon_color)
+            icon.setAttribute('aria-hidden', 'true')
+            d.appendChild(icon)
+          }
           d.appendChild(el('b', null, st.value))
           d.appendChild(el('span', null, st.label))
           statsEl.appendChild(d)

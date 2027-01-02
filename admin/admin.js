@@ -872,15 +872,26 @@
             subtitle: 'The 4 key metrics displayed in the hero.',
             describeItem: i => ({ title: i.value, subtitle: i.label }),
             buildFormFields: existing => {
-              const wrap = el('div', 'form-row')
-              const valIn = textInput(existing?.value, '1,500+')
-              const lblIn = textInput(existing?.label, 'Students coordinated')
-              wrap.append(field('Value', valIn), field('Label', lblIn))
+              const wrap = el('div', 'form-grid')
+              const row1 = el('div', 'form-row')
+              const valIn = textInput(existing?.value, '4+')
+              const lblIn = textInput(existing?.label, 'Projects')
+              row1.append(field('Value', valIn), field('Label', lblIn))
+              const row2 = el('div', 'form-row')
+              const iconIn = textInput(existing?.icon_class || '', 'fa-solid fa-code')
+              const colorIn = textInput(existing?.icon_color || '#9333ea', '#9333ea', 'color')
+              row2.append(field('Font Awesome icon class', iconIn), field('Icon colour', colorIn))
+              wrap.append(row1, row2)
               return {
                 node: wrap,
                 getPayload: () => {
                   if (!valIn.value.trim() || !lblIn.value.trim()) throw new Error('Value and label are required.')
-                  return { value: valIn.value.trim(), label: lblIn.value.trim() }
+                  return {
+                    value: valIn.value.trim(),
+                    label: lblIn.value.trim(),
+                    icon_class: iconIn.value.trim() || null,
+                    icon_color: colorIn.value
+                  }
                 }
               }
             }
